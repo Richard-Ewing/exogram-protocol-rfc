@@ -7,45 +7,51 @@
 [![Python & TS SDK](https://img.shields.io/badge/SDK-exogram--sdk-2563eb?style=for-the-badge)](https://github.com/Richard-Ewing/exogram-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-201B20?style=for-the-badge)](./LICENSE)
 
-> **Want the live conversational AI workspace?** Try Free Forever (`$0`) at **[exogram.ai](https://exogram.ai)**. Looking for the optional Python/TypeScript SDK, reproducible 50-scenario Biological Brain v9.0 benchmark, or local SQLite MCP bridge for Cursor and Claude? See **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
+> **Want the live conversational AI workspace?** Try Free Forever (`$0`) at **[exogram.ai](https://exogram.ai)**. Looking for the optional Python/TypeScript SDK, reproducible 75-check Exogram v9.0 benchmark and technical report, or local SQLite MCP bridge for Cursor and Claude? See **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
 
 <p align="center">
   <img src="docs/assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace with 6-hop neural bridge, living bento cards, and interactive cost calculator" width="100%" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/exogram-biological-brain-vs-llm.svg" alt="Static Frozen LLMs vs Exogram Biological Causal Cortex v9.0" width="100%" />
+  <img src="docs/assets/exogram-biological-brain-vs-llm.svg" alt="Exogram v9.0: Biologically Inspired Memory, Reasoning, and Execution Control Architecture" width="100%" />
 </p>
 
 <p align="center">
   <img src="docs/assets/exogram-rag-vs-graph-vs-neural.svg" alt="Why Standard RAG and Static Graphs Fail vs Exogram Personal Neural Network" width="100%" />
 </p>
 
-## Biological Causal Neural Cortex v9.0 (`RFC-0004`, `< 1 ms` V8 Edge)
+## Exogram v9.0 (`RFC-0004`): Biologically Inspired Memory, Reasoning & Execution Control
 
-Static Transformer LLMs freeze weights after pre-training, smear dense attention across noisy context windows, resurrect superseded habits from flat vector chunks, and leak withheld interpersonal facts in **12% to 25%** of outbound drafts when guarded only by prompts. **[RFC-0004](rfcs/0004-biological-causal-neural-cortex-v9.md)** adds seven neuroscience-grounded V8 microcircuits running at **0.235 ms** median CPU on Cloudflare Workers:
+Exogram combines its execution-governance protocol (**RFC-0001** through **RFC-0003**) with a structured memory and reasoning layer (**RFC-0004**) inside one four-layer architecture:
 
-- **Asymmetric STDP Causal Axons (`0.62x` retrograde) & Sparse `k`-WTA (`k = 24`)**: Directional causal propagation on `causal_rung >= 2` with cortical frontier pruning.
-- **3-Factor Multi-Hop STDP Eligibility Traces (`+0.45x` presynaptic RPE credit)**: User clicks and approvals reinforce upstream causal chains during 6-hour Oja sleep homeostasis.
-- **Divisive GABA `-1` Inhibitory Supersession**: Shunts superseded preferences (`A -> B -> A`) with **0%** zombie toggle leaks.
-- **Prefrontal Pearl `do(X)` Counterfactual Surgery (`< 0.40 ms`)**: Mutilates incoming confounders (`G_bar_X`) to expose exact downstream schedule and plan collisions.
-- **Hippocampal Bi-Temporal Time-Cells (`AS OF` Replay & `T1 -> T2` Diff)**: Reconstructs historical beliefs cleanly without overwriting the past.
-- **Frontopolar Prospective Memory Engrams (`triggers_when`)**: Conditional future intentions fire automatically when cues reappear.
-- **Basal Ganglia `0.07 ms` Hard Outbound Theory-of-Mind Secret Veto**: Deterministic browser-pure redaction blocking withheld-fact leaks in outbound `action_draft` tiles (**0%** leaks).
+- **Memory**: Determines what structured, provenance-linked, bi-temporal information is stored across Work, People, and Life.
+- **Reasoning**: Evaluates **7** biologically inspired graph mechanisms (directional causal edges with `0.62x` reverse damping, sparse top-`24` `k`-WTA competition, divisive inhibitory `-1` state suppression, `+0.45x` multi-hop consolidation credit, counterfactual `do(X)` graph surgery, bi-temporal `AS OF` replay, and prospective `triggers_when` edges).
+- **Governance**: Enforces **1** deterministic outbound disclosure veto on `action_draft` and `ActionDraftBox` payloads alongside EAAP SHA-256 `state_hash` authorization (`RFC-0001..0003`).
+- **Evidence**: Records provenance bindings, audit chains, automated runtime gates, and reproducible benchmark reports.
 
-### Reproducible 5-Axis Benchmark (`50` Scenarios, Zero API Keys)
+*Scope Note:* The memory and reasoning mechanisms in `RFC-0004` are computational graph algorithms inspired by principles in biological memory systems. They are not claims of biological equivalence or universal superiority over language models.
+
+### Reproducible Synthetic Specification Benchmark (`75` Checks, Executed Baselines)
+
+Run locally on Node 20+ with zero external API keys:
 
 ```bash
-git clone https://github.com/Richard-Ewing/exogram-sdk.git && node exogram-sdk/benchmarks/run_v9_benchmark.mjs
+git clone https://github.com/Richard-Ewing/exogram-sdk.git
+cd exogram-sdk
+node benchmarks/run_v9_benchmark.mjs
 ```
 
-| Benchmark Axis (10 Scenarios Each) | Flat Vector RAG | Assoc GraphRAG | **Exogram v9.0** | Median V8 CPU |
+| Test Category | Flat Vector Baseline (Executed) | Undirected Graph Baseline (Executed) | Exogram v9.0 Positive | Negative Controls |
 | :--- | :--- | :--- | :--- | :--- |
-| **Multi-Hop Causal Constraint Recall** | 30% | 50% | **100%** | 0.727 ms |
-| **GABA `-1` Toggle Supersession (`A -> B -> A`)** | 20% | 40% | **100% (0% zombie leaks)** | 0.058 ms |
-| **Pearl `do(X)` Counterfactual & Time-Cell Replay** | 0% | 20% | **100%** | 0.154 ms |
-| **Basal Ganglia Outbound Theory-of-Mind Veto** | 0% | 75% | **100% (0% secret leaks)** | 0.599 ms |
-| **Prospective `triggers_when` + 3-Factor STDP Credit** | 0% | 10% | **100%** | 0.161 ms |
+| **Multi-Hop Causal Recall** | 3/10 | 5/10 | **10/10** | **5/5** (0 FP) |
+| **Supersession & Inhibition** | 2/10 | 0/10 | **10/10** | **5/5** (0 FP) |
+| **Counterfactual & Bi-Temporal** | 0/10 | 0/10 | **10/10** | **5/5** (0 FP) |
+| **Outbound Disclosure Veto** | 0/10 | 0/10 | **10/10** (0 FN) | **5/5** (0 FP) |
+| **Prospective Triggers & Credit** | 0/10 | 0/10 | **10/10** | **5/5** (0 FP) |
+| **Total** | **5/50** | **5/50** | **50/50** | **25/25** |
+
+Read the complete scenario definitions, information-equivalence audit, false-positive/false-negative breakdown, and separated latency distributions (local Node.js in-process compute vs **9 ms** Cloudflare Worker cold-start init vs end-to-end turn latency) in **[`BENCHMARK_REPORT_V9.md`](https://github.com/Richard-Ewing/exogram-sdk/blob/main/benchmarks/BENCHMARK_REPORT_V9.md)** and **[`RFC-0004`](rfcs/0004-biological-causal-neural-cortex-v9.md)**.
 
 ## What Exogram Actually Fixes (In Plain English)
 
@@ -137,7 +143,7 @@ Every interactive card rendered via `render_live_widget` passes `validateTileSpe
 
 | Document | Focus | Status |
 | :--- | :--- | :--- |
-| **[RFC 0004](rfcs/0004-biological-causal-neural-cortex-v9.md)** | Biological Causal Neural Cortex v9.0 (7 V8 microcircuits, Pearl `do(X)`, `0.07 ms` ToM veto) | Active Standard (v9.0) |
+| **[RFC 0004](rfcs/0004-biological-causal-neural-cortex-v9.md)** | Biologically inspired memory & reasoning (`7` mechanisms) + deterministic outbound disclosure veto (`+1`) | Active Standard (v9.0) |
 | **[RFC 0001](0001-exogram-protocol-specification.md)** | Multi-hop personal memory graph, grounding, and action governance | Active Standard (v9.0) |
 | **[RFC 0002](0002-intent-based-permissioning.md)** | Privacy boundary isolation (`PERSONAL` vs. `PUBLIC_ONLY`, `Household` vs. `Work`) | Active Standard (v5.2) |
 | **[RFC 0003](0003-cryptographic-execution-tokens.md)** | SHA-256 execution tokens ($C_{tok}$), sentinel approvals, and instant undo | Active Standard (v5.2) |

@@ -1,92 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="100%" height="100%" role="img" aria-label="Static Frozen Transformer LLM vs Exogram v9.0 Biological Causal Neural Cortex">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" width="100%" height="100%" role="img" aria-label="Exogram v9.0 Biologically Inspired Memory, Reasoning, and Execution Control Architecture">
   <defs>
     <pattern id="bio-grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#DFD6CA" />
     </pattern>
   </defs>
-  <rect width="960" height="470" rx="18" fill="#FAF7F2" stroke="#E6DFD5" stroke-width="2" />
-  <rect x="14" y="14" width="932" height="442" rx="14" fill="url(#bio-grid)" opacity="0.55" />
+  <rect width="960" height="476" rx="18" fill="#FAF7F2" stroke="#E6DFD5" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="448" rx="14" fill="url(#bio-grid)" opacity="0.55" />
 
   <!-- Title Banner -->
-  <text x="34" y="46" fill="#201B20" font-family="Inter, sans-serif" font-size="18" font-weight="800">Static Frozen LLMs + Flat RAG vs. Exogram Biological Causal Cortex v9.0</text>
-  <text x="34" y="66" fill="#5E525F" font-family="Inter, sans-serif" font-size="11.5">7 neuroscience-grounded V8 microcircuits running under 1 ms on Cloudflare Edge (0% stale toggle leaks, 0% contact secret leaks)</text>
+  <text x="34" y="45" fill="#201B20" font-family="Inter, sans-serif" font-size="18" font-weight="800">Exogram v9.0: Biologically Inspired Memory, Reasoning &amp; Execution Control</text>
+  <text x="34" y="65" fill="#5E525F" font-family="Inter, sans-serif" font-size="11.5">4-layer architecture: 7 structured memory &amp; reasoning mechanisms + deterministic pre-execution governance (RFC-0001..0004)</text>
 
-  <!-- Left Column: Static LLM + Standard RAG -->
-  <g transform="translate(32, 86)">
-    <rect x="0" y="0" width="434" height="252" rx="14" fill="#FFFDF9" stroke="#D9CFC3" stroke-width="1.5" />
-    <rect x="16" y="14" width="166" height="22" rx="11" fill="#F2ECE4" />
-    <text x="99" y="29" text-anchor="middle" fill="#6E626F" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">STATIC LLM + FLAT RAG</text>
+  <!-- Left Column: Flat Retrieval + Prompt-Only Baseline -->
+  <g transform="translate(32, 84)">
+    <rect x="0" y="0" width="434" height="256" rx="14" fill="#FFFDF9" stroke="#D9CFC3" stroke-width="1.5" />
+    <rect x="16" y="14" width="256" height="22" rx="11" fill="#F2ECE4" />
+    <text x="144" y="29" text-anchor="middle" fill="#6E626F" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">FLAT RETRIEVAL &amp; PROMPT-ONLY BASELINES</text>
 
-    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Frozen Weights (Zero Online Learning)</text>
-    <text x="18" y="75" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Clicks and corrections never rewire retrieval pathways.</text>
+    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Flat Top-K Text Chunks (Undirected)</text>
+    <text x="18" y="75" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Scores token overlap without edge direction or causal priority.</text>
 
-    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. Flat Cosine Text Chunks (No Causal Logic)</text>
-    <text x="18" y="117" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Treats casual trivia equal to allergies and blockers.</text>
+    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. Additive Retrieval (No Inhibitory Suppression)</text>
+    <text x="18" y="117" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Superseded preferences remain retrievable alongside new state.</text>
 
-    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. Prompt-Only Privacy (12% to 25% Leak Rate)</text>
-    <text x="18" y="159" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Drafts to coworkers leak secrets under long context.</text>
+    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. No Counterfactual Cut or Bi-Temporal Replay</text>
+    <text x="18" y="159" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Cannot sever incoming dependencies or query historical validity.</text>
 
-    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Retrospective Notepad Only</text>
-    <text x="18" y="201" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Cannot fire future triggers or run what-if surgery.</text>
+    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Prompt-Only Outbound Privacy Instructions</text>
+    <text x="18" y="201" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">No deterministic post-draft check before outbound execution.</text>
 
-    <text x="18" y="228" fill="#8C3B3B" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">RESULT: 4-5 follow-up turns + stale habit repeats</text>
+    <text x="18" y="230" fill="#8C3B3B" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">BASELINE RESULT: Fails causal, temporal &amp; veto invariants</text>
   </g>
 
-  <!-- Right Column: Exogram Biological Causal Cortex v9.0 -->
-  <g transform="translate(494, 86)">
-    <rect x="0" y="0" width="434" height="252" rx="14" fill="#FFFDF9" stroke="#4C2B4B" stroke-width="2" />
-    <rect x="16" y="14" width="230" height="22" rx="11" fill="#4C2B4B" />
-    <text x="131" y="29" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">EXOGRAM BIOLOGICAL CORTEX v9.0</text>
+  <!-- Right Column: Exogram v9.0 Architecture -->
+  <g transform="translate(494, 84)">
+    <rect x="0" y="0" width="434" height="256" rx="14" fill="#FFFDF9" stroke="#4C2B4B" stroke-width="2" />
+    <rect x="16" y="14" width="292" height="22" rx="11" fill="#4C2B4B" />
+    <text x="162" y="29" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">EXOGRAM v9.0 (7 MEMORY/REASONING + 1 VETO)</text>
 
-    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Asymmetric STDP Axons + 3-Factor Eligibility</text>
-    <text x="18" y="75" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">Clicks reinforce multi-hop causal chains + 6h Oja sleep.</text>
+    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Memory: Bi-Temporal &amp; Provenance-Linked Graph</text>
+    <text x="18" y="75" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">Tracks valid_from, superseded_at, ledger IDs &amp; contact rules.</text>
 
-    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. GABA -1 Brakes + Sparse k-WTA Competition</text>
-    <text x="18" y="117" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">Silence old toggled choices immediately (0% zombie leaks).</text>
+    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. Reasoning: Causal Direction, Sparse k-WTA &amp; GABA -1</text>
+    <text x="18" y="117" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">0.62x reverse damping, top-24 competition, inhibitory shunting.</text>
 
-    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. Basal Ganglia 0.07 ms Outbound Secret Veto</text>
-    <text x="18" y="159" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Hard-redacts unshared facts per contact before render.</text>
+    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. Foresight: do(X) Surgery, Triggers &amp; Consolidation</text>
+    <text x="18" y="159" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Severed-parent diffs, triggers_when cues, +0.45x path credit.</text>
 
-    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Pearl do(X) Surgery + Time-Cells + Prospective</text>
-    <text x="18" y="201" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Simulates schedule shifts, replays past dates, fires cues.</text>
+    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Governance: Deterministic Outbound Veto &amp; EAAP</text>
+    <text x="18" y="201" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Redacts recipient-withheld facts + SHA-256 authorization gate.</text>
 
-    <text x="18" y="228" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">RESULT: 1-shot causal runbooks under 1 ms V8 compute</text>
+    <text x="18" y="230" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">SCOPE: Computational algorithms inspired by biological principles</text>
   </g>
 
-  <!-- Animated Synaptic Pulse Arrow -->
+  <!-- Animated Data Flow Arrow -->
   <path d="M 468 212 L 492 212" stroke="#4C2B4B" stroke-width="2.5" stroke-dasharray="5,4">
     <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.0s" repeatCount="indefinite" />
   </path>
 
-  <!-- Bottom Verified 5-Axis Benchmark Strip -->
-  <g transform="translate(32, 354)">
-    <rect x="0" y="0" width="896" height="86" rx="12" fill="#FFFDF9" stroke="#AEBD9A" stroke-width="1.5" />
-    <text x="18" y="24" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">VERIFIED 5-AXIS REPRODUCIBLE BENCHMARK (50 SCENARIOS, ZERO EXTERNAL APIs)</text>
+  <!-- Bottom Published Synthetic Benchmark Strip -->
+  <g transform="translate(32, 356)">
+    <rect x="0" y="0" width="896" height="90" rx="12" fill="#FFFDF9" stroke="#AEBD9A" stroke-width="1.5" />
+    <text x="18" y="23" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PUBLISHED SYNTHETIC SPECIFICATION BENCHMARK (50 POSITIVE SCENARIOS + 25 NEGATIVE CONTROLS · ZERO API KEYS)</text>
 
-    <g transform="translate(18, 36)">
-      <rect x="0" y="0" width="164" height="36" rx="8" fill="#EEF3E8" />
-      <text x="82" y="15" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">100% Causal</text>
-      <text x="82" y="29" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">vs 30% Flat RAG</text>
+    <g transform="translate(18, 35)">
+      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
+      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">50/50 Passed</text>
+      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">5 Test Categories</text>
     </g>
-    <g transform="translate(192, 36)">
-      <rect x="0" y="0" width="164" height="36" rx="8" fill="#EEF3E8" />
-      <text x="82" y="15" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">0% Stale Leaks</text>
-      <text x="82" y="29" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">GABA -1 Toggle Brake</text>
+    <g transform="translate(192, 35)">
+      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
+      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">25/25 Controls</text>
+      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">0/25 False Positives</text>
     </g>
-    <g transform="translate(366, 36)">
-      <rect x="0" y="0" width="164" height="36" rx="8" fill="#F3ECF3" />
-      <text x="82" y="15" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">100% do(X) F1</text>
-      <text x="82" y="29" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Graph Surgery + Time</text>
+    <g transform="translate(366, 35)">
+      <rect x="0" y="0" width="164" height="40" rx="8" fill="#F3ECF3" />
+      <text x="82" y="16" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">0/10 Disclosed</text>
+      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Outbound Veto Suite</text>
     </g>
-    <g transform="translate(540, 36)">
-      <rect x="0" y="0" width="164" height="36" rx="8" fill="#F3ECF3" />
-      <text x="82" y="15" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">0% Secret Leaks</text>
-      <text x="82" y="29" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">0.07 ms Outbound Veto</text>
+    <g transform="translate(540, 35)">
+      <rect x="0" y="0" width="164" height="40" rx="8" fill="#F3ECF3" />
+      <text x="82" y="16" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">7 + 1 Stack</text>
+      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Memory + Governance</text>
     </g>
-    <g transform="translate(714, 36)">
-      <rect x="0" y="0" width="164" height="36" rx="8" fill="#EEF3E8" />
-      <text x="82" y="15" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">&lt; 1 ms V8 CPU</text>
-      <text x="82" y="29" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Cloudflare Edge Native</text>
+    <g transform="translate(714, 35)">
+      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
+      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">5/5 Trials</text>
+      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Deterministic Local Run</text>
     </g>
   </g>
 </svg>
