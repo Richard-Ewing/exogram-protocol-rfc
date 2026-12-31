@@ -1,6 +1,6 @@
 # Exogram Protocol (`RFC-0001`)
 
-**The open architecture behind [Exogram.ai](https://exogram.ai): a complete conversational AI workspace routing 16 top AI models, 3-stage parallel swarms, 30+ interactive Living Tiles, permanent 5-layer learning, and live screen/desktop action with explicit approval.**
+**The open architecture behind [Exogram.ai](https://exogram.ai): a conversational AI you talk to normally without a PhD in prompt engineering, four paid chatbot tabs, or babysitting follow-ups.**
 
 [![Status: Active Spec (Dec 2026)](https://img.shields.io/badge/Spec-v5.2_(Dec_2026)-059669?style=for-the-badge)](https://exogram.ai)
 [![Live Workspace](https://img.shields.io/badge/Live_App-exogram.ai-4C2B4B?style=for-the-badge)](https://exogram.ai/dashboard/chat)
@@ -10,14 +10,18 @@
 > **Want the live conversational AI workspace?** Try Free Forever (`$0`) at **[exogram.ai](https://exogram.ai)**. Looking for the optional Python/TypeScript SDK or local SQLite MCP bridge for Cursor and Claude? See **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
 
 <p align="center">
-  <img src="docs/assets/knowledge-graph-viz.png" alt="Exogram Conversational AI Workspace and 5-Layer Learning Brain" width="100%" />
+  <img src="docs/assets/exogram-showcase.webp" alt="Exogram conversational AI workspace preview" width="100%" />
 </p>
 
-## What Exogram Actually Is (In Plain English)
+<p align="center">
+  <img src="docs/assets/exogram-rag-vs-graph-vs-neural.svg" alt="Why Standard RAG and Static Graphs Fail vs Exogram Personal Neural Network" width="100%" />
+</p>
 
-Most people first hear about Exogram as a memory plugin, then realize they are still paying $80 a month for four separate chatbots that forget everything, stall on 20 clarifying questions, and leave them babysitting tabs.
+## What Exogram Actually Fixes (In Plain English)
 
-**[Exogram.ai](https://exogram.ai)** is a complete conversational AI and multi-agent workspace built to replace that entire pile of shelfware under one roof (`$0` Free Forever or `$19/mo` Pro):
+You should not need a PhD in prompt engineering, $80 a month across four separate chatbots, and 20 back-and-forth clarifying questions just to get an AI that knows your week and helps move work forward.
+
+**[Exogram.ai](https://exogram.ai)** replaces that pile of tab-switching with one conversational AI workspace (`$0` Free Forever or `$19/mo` Pro):
 
 1. **16-Provider Auto Router:** Stop bouncing between ChatGPT, Claude, Gemini, Perplexity, and Grok. Exogram routes each turn to the right model across 16 top AI providers (including Gemini 4 Hydrogen and Neon) over one shared context.
 2. **3-Stage Parallel Agent Swarms:** Instead of single-threaded loops that burn credits, specialist agents run in parallel. Private facts stay strictly on zero-data-retention routes while public scouts fetch live prices and verifiable sources (`stripVaultAndPiiFromPublicSubtask`).

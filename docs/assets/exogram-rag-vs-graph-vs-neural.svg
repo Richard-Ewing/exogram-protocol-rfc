@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Exogram architecture comparison: Standard RAG vs Knowledge Graph vs Personal Neural Network">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 24px; font-weight: 700; fill: #201B20; letter-spacing: -0.3px; }
+      .subtitle { font-size: 14px; font-weight: 500; fill: #5E555E; }
+      .col-badge { font-size: 11px; font-weight: 700; letter-spacing: 0.9px; }
+      .col-title { font-size: 18px; font-weight: 700; fill: #201B20; }
+      .col-sub { font-size: 12.5px; font-weight: 500; fill: #5E555E; }
+      .node-txt { font-size: 11.5px; font-weight: 600; fill: #201B20; text-anchor: middle; }
+      .node-txt-w { font-size: 11.5px; font-weight: 700; fill: #FAF7F2; text-anchor: middle; }
+      .node-muted { font-size: 11px; font-weight: 500; fill: #8A818A; text-anchor: middle; }
+      .foot-label { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+      .foot-body { font-size: 12.5px; font-weight: 500; fill: #332B33; }
+    </style>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#F2ECE4"/>
+    </linearGradient>
+    <linearGradient id="exoCardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7F1F6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="560" rx="20" fill="url(#bgGrad)" stroke="#E3DACF" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="48" class="font-sans title">Why Standard AI Forgets Your Life (and How Exogram Connects It)</text>
+  <text x="40" y="72" class="font-sans subtitle">Real prompt: "Move Thursday's client review to 3 PM." No prompt engineering. No babysitting four tabs.</text>
+
+  <!-- COLUMN 1: STANDARD RAG -->
+  <rect x="40" y="96" width="350" height="428" rx="14" fill="#FFFFFF" stroke="#E5DDD3" stroke-width="1.5"/>
+  <rect x="60" y="114" width="126" height="22" rx="11" fill="#F3EFEA"/>
+  <text x="123" y="129" class="font-sans col-badge" fill="#6F656F" text-anchor="middle">1. STANDARD RAG</text>
+  <text x="60" y="160" class="font-sans col-title">Flat Vector Chunks</text>
+  <text x="60" y="180" class="font-sans col-sub">Matches keywords in isolated silos.</text>
+
+  <!-- RAG Diagram Area -->
+  <rect x="60" y="198" width="310" height="194" rx="10" fill="#FAF8F5" stroke="#ECE6DE" stroke-width="1"/>
+  <!-- Query box -->
+  <rect x="135" y="212" width="160" height="30" rx="6" fill="#201B20"/>
+  <text x="215" y="231" class="font-sans node-txt-w">Client review -> 3 PM</text>
+  <!-- Single arrow down -->
+  <line x1="215" y1="242" x2="215" y2="274" stroke="#9B929B" stroke-width="2"/>
+  <polygon points="215,280 210,271 220,271" fill="#9B929B"/>
+  <!-- Matched chunk -->
+  <rect x="143" y="282" width="144" height="34" rx="6" fill="#ECE6DE" stroke="#B4AAB4" stroke-width="1.5"/>
+  <text x="215" y="303" class="font-sans node-txt">Calendar Invite</text>
+  <!-- Disconnected missed chunks -->
+  <rect x="74" y="338" width="84" height="34" rx="6" fill="#FFFFFF" stroke="#D5CCC2" stroke-dasharray="4 3"/>
+  <text x="116" y="359" class="font-sans node-muted">Slide Deck</text>
+  <rect x="172" y="338" width="90" height="34" rx="6" fill="#FFFFFF" stroke="#D5CCC2" stroke-dasharray="4 3"/>
+  <text x="217" y="359" class="font-sans node-muted">School Pickup</text>
+  <rect x="276" y="338" width="80" height="34" rx="6" fill="#FFFFFF" stroke="#D5CCC2" stroke-dasharray="4 3"/>
+  <text x="316" y="359" class="font-sans node-muted">Dinner Plan</text>
+  <text x="215" y="385" class="font-sans" font-size="10.5" fill="#A25353" text-anchor="middle" font-weight="600">3 ripple effects completely missed</text>
+
+  <!-- RAG Footer -->
+  <text x="60" y="420" class="font-sans foot-label" fill="#9B3B3B">WHAT BREAKS</text>
+  <text x="60" y="442" class="font-sans foot-body">Only edits the calendar event. Misses</text>
+  <text x="60" y="460" class="font-sans foot-body">that 3 PM collides with school pickup</text>
+  <text x="60" y="478" class="font-sans foot-body">and your draft deck is still unfinished.</text>
+  <text x="60" y="504" class="font-sans" font-size="11.5" font-weight="700" fill="#7D727D">Result: You babysit every follow-up.</text>
+
+  <!-- COLUMN 2: STATIC KNOWLEDGE GRAPH -->
+  <rect x="415" y="96" width="350" height="428" rx="14" fill="#FFFFFF" stroke="#E5DDD3" stroke-width="1.5"/>
+  <rect x="435" y="114" width="154" height="22" rx="11" fill="#F3EFEA"/>
+  <text x="512" y="129" class="font-sans col-badge" fill="#6F656F" text-anchor="middle">2. KNOWLEDGE GRAPH</text>
+  <text x="435" y="160" class="font-sans col-title">Rigid Static Triples</text>
+  <text x="435" y="180" class="font-sans col-sub">Follows fixed 1-hop links you pre-wired.</text>
+
+  <!-- Graph Diagram Area -->
+  <rect x="435" y="198" width="310" height="198" rx="10" fill="#FAF8F5" stroke="#ECE6DE" stroke-width="1"/>
+  <!-- Edges -->
+  <line x1="590" y1="240" x2="520" y2="288" stroke="#7E7580" stroke-width="2"/>
+  <line x1="590" y1="240" x2="660" y2="288" stroke="#7E7580" stroke-width="2"/>
+  <line x1="520" y1="312" x2="520" y2="342" stroke="#C8C0C8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="660" y1="312" x2="660" y2="342" stroke="#C8C0C8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Nodes -->
+  <rect x="515" y="210" width="150" height="30" rx="6" fill="#201B20"/>
+  <text x="590" y="229" class="font-sans node-txt-w">Client Review</text>
+  <rect x="462" y="282" width="116" height="30" rx="6" fill="#EAE3EE" stroke="#9D8BA3" stroke-width="1.5"/>
+  <text x="520" y="301" class="font-sans node-txt">Calendar (3 PM)</text>
+  <rect x="602" y="282" width="116" height="30" rx="6" fill="#EAE3EE" stroke="#9D8BA3" stroke-width="1.5"/>
+  <text x="660" y="301" class="font-sans node-txt">Q4 Slide Deck</text>
+  <!-- Stopped nodes -->
+  <rect x="462" y="340" width="116" height="28" rx="6" fill="#FFFFFF" stroke="#D5CCC2" stroke-dasharray="4 3"/>
+  <text x="520" y="358" class="font-sans node-muted">School Pickup?</text>
+  <rect x="602" y="340" width="116" height="28" rx="6" fill="#FFFFFF" stroke="#D5CCC2" stroke-dasharray="4 3"/>
+  <text x="660" y="358" class="font-sans node-muted">Approval Gate?</text>
+  <text x="590" y="384" class="font-sans" font-size="10.5" fill="#8C6239" text-anchor="middle" font-weight="600">Stops at work silo, outputs raw text only</text>
+
+  <!-- Graph Footer -->
+  <text x="435" y="420" class="font-sans foot-label" fill="#8C6239">WHERE IT STALLS</text>
+  <text x="435" y="442" class="font-sans foot-body">Finds the linked deck, then stops cold.</text>
+  <text x="435" y="460" class="font-sans foot-body">Cannot weigh recency, cross into family</text>
+  <text x="435" y="478" class="font-sans foot-body">schedules, or build an actionable card.</text>
+  <text x="435" y="504" class="font-sans" font-size="11.5" font-weight="700" fill="#7D727D">Result: Smart lookup, zero execution.</text>
+
+  <!-- COLUMN 3: EXOGRAM PERSONAL NEURAL NETWORK -->
+  <rect x="790" y="96" width="370" height="428" rx="14" fill="url(#exoCardGrad)" stroke="#4C2B4B" stroke-width="2.2"/>
+  <rect x="810" y="114" width="218" height="22" rx="11" fill="#4C2B4B"/>
+  <text x="919" y="129" class="font-sans col-badge" fill="#FAF7F2" text-anchor="middle">3. EXOGRAM NEURAL NETWORK</text>
+  <text x="810" y="160" class="font-sans col-title" fill="#4C2B4B">Living Multi-Hop Context</text>
+  <text x="810" y="180" class="font-sans col-sub">Connects Work, People, and Home safely.</text>
+
+  <!-- Neural Diagram Area -->
+  <rect x="810" y="198" width="330" height="194" rx="10" fill="#FFFFFF" stroke="#DFD1DF" stroke-width="1.2"/>
+  <!-- Glowing activation paths -->
+  <line x1="975" y1="242" x2="885" y2="288" stroke="#4C2B4B" stroke-width="2.4"/>
+  <line x1="975" y1="242" x2="975" y2="288" stroke="#4C2B4B" stroke-width="2.4"/>
+  <line x1="975" y1="242" x2="1065" y2="288" stroke="#4C2B4B" stroke-width="2.4"/>
+  <line x1="885" y1="316" x2="975" y2="346" stroke="#5A7D56" stroke-width="2"/>
+  <line x1="975" y1="316" x2="975" y2="346" stroke="#5A7D56" stroke-width="2"/>
+  <line x1="1065" y1="316" x2="975" y2="346" stroke="#5A7D56" stroke-width="2"/>
+  <!-- Hub -->
+  <rect x="895" y="210" width="160" height="32" rx="8" fill="#4C2B4B"/>
+  <text x="975" y="230" class="font-sans node-txt-w">Client Review -> 3 PM</text>
+  <!-- 3 Activated Spheres -->
+  <rect x="824" y="286" width="122" height="30" rx="6" fill="#F2EAF2" stroke="#4C2B4B" stroke-width="1.5"/>
+  <text x="885" y="305" class="font-sans node-txt">Work: Q4 Deck</text>
+  <rect x="954" y="286" width="42" height="30" rx="6" fill="#EAF2EA" stroke="#5A7D56" stroke-width="1.5"/>
+  <text x="975" y="305" class="font-sans node-txt" font-size="10">3 PM</text>
+  <rect x="1004" y="286" width="122" height="30" rx="6" fill="#F2EAF2" stroke="#4C2B4B" stroke-width="1.5"/>
+  <text x="1065" y="305" class="font-sans node-txt">Home: Pickup</text>
+  <!-- Action Card Output -->
+  <rect x="838" y="344" width="274" height="36" rx="8" fill="#201B20"/>
+  <text x="975" y="366" class="font-sans node-txt-w">Live Drafts + [Approve Step] + Undo</text>
+
+  <!-- Exogram Footer -->
+  <text x="810" y="420" class="font-sans foot-label" fill="#3D6B39">WHAT HAPPENS IN TURN 1</text>
+  <text x="810" y="442" class="font-sans foot-body">Flags the 3 PM school pickup clash, drafts</text>
+  <text x="810" y="460" class="font-sans foot-body">a reschedule note to Alex and a text home,</text>
+  <text x="810" y="478" class="font-sans foot-body">keeps private data off public web lookups.</text>
+  <text x="810" y="504" class="font-sans" font-size="11.5" font-weight="700" fill="#4C2B4B">Result: One plain sentence. Zero cleanup.</text>
+</svg>
