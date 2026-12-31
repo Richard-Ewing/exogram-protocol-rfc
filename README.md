@@ -5,7 +5,7 @@
 [![Status: Active Standard](https://img.shields.io/badge/Status-Active_Specification_v5-059669?style=for-the-badge)](https://exogram.ai)
 [![Live Workspace](https://img.shields.io/badge/Live_Runtime-exogram.ai%2Fdashboard%2Fchat-4C2B4B?style=for-the-badge)](https://exogram.ai/dashboard/chat)
 [![Python & TS SDK](https://img.shields.io/badge/Open_Core_SDK-exogram--sdk-2563eb?style=for-the-badge)](https://github.com/Richard-Ewing/exogram-sdk)
-[![License: MIT](https://img.shields.io/badge/License-MIT-201B20?style=for-the-badge)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-201B20?style=for-the-badge)](./LICENSE)
 
 > **🚀 Looking for the Runnable Python/TS SDK, FastMCP Server & 30-Second Local/Cloud Quickstart?** Star and clone **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
 
