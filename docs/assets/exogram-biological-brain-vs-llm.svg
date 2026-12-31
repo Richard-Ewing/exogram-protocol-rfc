@@ -1,92 +1,450 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" width="100%" height="100%" role="img" aria-label="Exogram v9.0 Biologically Inspired Memory, Reasoning, and Execution Control Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="100%" height="100%" role="img" aria-label="Exogram v9.0: Biologically Inspired Memory, Reasoning, and Execution Control Architecture">
   <defs>
-    <pattern id="bio-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#DFD6CA" />
-    </pattern>
+    <!-- Canvas & Surface Gradients -->
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F4" />
+      <stop offset="55%" stop-color="#F5EFE6" />
+      <stop offset="100%" stop-color="#ECE2D6" />
+    </linearGradient>
+    <linearGradient id="leftCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#F3ECE2" />
+    </linearGradient>
+    <linearGradient id="plumCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#532352" />
+      <stop offset="52%" stop-color="#311232" />
+      <stop offset="100%" stop-color="#1C0A1E" />
+    </linearGradient>
+    <linearGradient id="kpiCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8F3EC" />
+      <stop offset="100%" stop-color="#ECE3D8" />
+    </linearGradient>
+    <linearGradient id="wavePlumLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B3D6A" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#8B5688" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#4A1D4B" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="wavePlumDeep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3F1940" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#5E2D5E" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#280D29" stop-opacity="0.30" />
+    </linearGradient>
+
+    <!-- Illuminated Brain Gradients -->
+    <radialGradient id="centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7C97E" stop-opacity="0.45" />
+      <stop offset="45%" stop-color="#9A5B9D" stop-opacity="0.22" />
+      <stop offset="80%" stop-color="#6A336E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="brainCortexGrad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#B985BE" />
+      <stop offset="35%" stop-color="#7B3E80" />
+      <stop offset="72%" stop-color="#4B1D50" />
+      <stop offset="100%" stop-color="#280C2C" />
+    </radialGradient>
+    <radialGradient id="brainCerebellumGrad" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#965D9A" />
+      <stop offset="65%" stop-color="#4E1F54" />
+      <stop offset="100%" stop-color="#2A0E2E" />
+    </radialGradient>
+    <radialGradient id="coreBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF2" stop-opacity="0.95" />
+      <stop offset="32%" stop-color="#F9C76B" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#DE7F58" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#5B2460" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="axonGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6D8" />
+      <stop offset="55%" stop-color="#F6BE66" />
+      <stop offset="100%" stop-color="#E2875D" />
+    </linearGradient>
+
+    <!-- Soft Elevation & Glow Filters -->
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#3E283E" flood-opacity="0.09" />
+    </filter>
+    <filter id="plumShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#280B29" flood-opacity="0.28" />
+    </filter>
+    <filter id="brainShadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#3B153E" flood-opacity="0.28" />
+    </filter>
+    <filter id="neuralGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="960" height="476" rx="18" fill="#FAF7F2" stroke="#E6DFD5" stroke-width="2" />
-  <rect x="14" y="14" width="932" height="448" rx="14" fill="url(#bio-grid)" opacity="0.55" />
 
-  <!-- Title Banner -->
-  <text x="34" y="45" fill="#201B20" font-family="Inter, sans-serif" font-size="18" font-weight="800">Exogram v9.0: Biologically Inspired Memory, Reasoning &amp; Execution Control</text>
-  <text x="34" y="65" fill="#5E525F" font-family="Inter, sans-serif" font-size="11.5">4-layer architecture: 7 structured memory &amp; reasoning mechanisms + deterministic pre-execution governance (RFC-0001..0004)</text>
+  <!-- Outer Editorial Board -->
+  <rect x="2" y="2" width="1276" height="646" rx="24" fill="url(#bgCanvas)" stroke="#E3D8C9" stroke-width="2" />
 
-  <!-- Left Column: Flat Retrieval + Prompt-Only Baseline -->
-  <g transform="translate(32, 84)">
-    <rect x="0" y="0" width="434" height="256" rx="14" fill="#FFFDF9" stroke="#D9CFC3" stroke-width="1.5" />
-    <rect x="16" y="14" width="256" height="22" rx="11" fill="#F2ECE4" />
-    <text x="144" y="29" text-anchor="middle" fill="#6E626F" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">FLAT RETRIEVAL &amp; PROMPT-ONLY BASELINES</text>
-
-    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Flat Top-K Text Chunks (Undirected)</text>
-    <text x="18" y="75" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Scores token overlap without edge direction or causal priority.</text>
-
-    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. Additive Retrieval (No Inhibitory Suppression)</text>
-    <text x="18" y="117" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Superseded preferences remain retrievable alongside new state.</text>
-
-    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. No Counterfactual Cut or Bi-Temporal Replay</text>
-    <text x="18" y="159" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">Cannot sever incoming dependencies or query historical validity.</text>
-
-    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Prompt-Only Outbound Privacy Instructions</text>
-    <text x="18" y="201" fill="#6E626F" font-family="Inter, sans-serif" font-size="10.5">No deterministic post-draft check before outbound execution.</text>
-
-    <text x="18" y="230" fill="#8C3B3B" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">BASELINE RESULT: Fails causal, temporal &amp; veto invariants</text>
+  <!-- Subtle Plum Mineral Bottom Contour Waves -->
+  <clipPath id="boardClip">
+    <rect x="2" y="2" width="1276" height="646" rx="24" />
+  </clipPath>
+  <g clip-path="url(#boardClip)">
+    <path d="M 0 606 C 180 578, 340 626, 560 600 C 780 574, 980 624, 1280 584 L 1280 650 L 0 650 Z" fill="url(#wavePlumLight)" />
+    <path d="M 0 624 C 240 602, 460 644, 720 614 C 950 588, 1110 628, 1280 606 L 1280 650 L 0 650 Z" fill="url(#wavePlumDeep)" />
+    <ellipse cx="640" cy="296" rx="190" ry="155" fill="url(#centerAura)" />
   </g>
 
-  <!-- Right Column: Exogram v9.0 Architecture -->
-  <g transform="translate(494, 84)">
-    <rect x="0" y="0" width="434" height="256" rx="14" fill="#FFFDF9" stroke="#4C2B4B" stroke-width="2" />
-    <rect x="16" y="14" width="292" height="22" rx="11" fill="#4C2B4B" />
-    <text x="162" y="29" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">EXOGRAM v9.0 (7 MEMORY/REASONING + 1 VETO)</text>
+  <!-- Top Header Strip -->
+  <g transform="translate(42, 22)">
+    <!-- Exogram Geometric Hexagon Triad Mark -->
+    <polygon points="14,1 25,7 25,20 14,26 3,20 3,7" fill="#4E1D4C" />
+    <polygon points="14,5 21,9 21,18 14,22 7,18 7,9" fill="none" stroke="#F5EFE6" stroke-width="1.3" />
+    <circle cx="14" cy="13.5" r="2.2" fill="#F6BE66" />
+    <line x1="14" y1="5" x2="14" y2="11" stroke="#F5EFE6" stroke-width="1.2" />
+    <line x1="14" y1="15.8" x2="8.5" y2="18.5" stroke="#F5EFE6" stroke-width="1.2" />
+    <line x1="14" y1="15.8" x2="19.5" y2="18.5" stroke="#F5EFE6" stroke-width="1.2" />
 
-    <text x="18" y="60" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">1. Memory: Bi-Temporal &amp; Provenance-Linked Graph</text>
-    <text x="18" y="75" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">Tracks valid_from, superseded_at, ledger IDs &amp; contact rules.</text>
-
-    <text x="18" y="102" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">2. Reasoning: Causal Direction, Sparse k-WTA &amp; GABA -1</text>
-    <text x="18" y="117" fill="#4C2B4B" font-family="Inter, sans-serif" font-size="10.5">0.62x reverse damping, top-24 competition, inhibitory shunting.</text>
-
-    <text x="18" y="144" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">3. Foresight: do(X) Surgery, Triggers &amp; Consolidation</text>
-    <text x="18" y="159" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Severed-parent diffs, triggers_when cues, +0.45x path credit.</text>
-
-    <text x="18" y="186" fill="#201B20" font-family="Inter, sans-serif" font-size="11.5" font-weight="700">4. Governance: Deterministic Outbound Veto &amp; EAAP</text>
-    <text x="18" y="201" fill="#2F4023" font-family="Inter, sans-serif" font-size="10.5">Redacts recipient-withheld facts + SHA-256 authorization gate.</text>
-
-    <text x="18" y="230" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">SCOPE: Computational algorithms inspired by biological principles</text>
+    <text x="36" y="19" fill="#1D161E" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" letter-spacing="0.8">EXOGRAM</text>
+    <line x1="122" y1="5" x2="122" y2="22" stroke="#CBBEC9" stroke-width="1.5" />
+    <text x="136" y="18" fill="#5D4D5E" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">BIOLOGICALLY INSPIRED ARCHITECTURE v9.0</text>
+    <text x="1196" y="18" text-anchor="end" fill="#6F5F70" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">MEMORY  &#183;  REASONING  &#183;  GOVERNANCE  &#183;  EVIDENCE</text>
   </g>
 
-  <!-- Animated Data Flow Arrow -->
-  <path d="M 468 212 L 492 212" stroke="#4C2B4B" stroke-width="2.5" stroke-dasharray="5,4">
-    <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.0s" repeatCount="indefinite" />
-  </path>
+  <!-- Editorial Hero Headline & Qualified Subtitle -->
+  <text x="640" y="79" text-anchor="middle" fill="#1B151C" font-family="Georgia, Times New Roman, serif" font-size="30" font-weight="700">
+    Flat Vector &amp; Graph Baselines vs. <tspan fill="#5B1E59">Exogram Causal Cortex v9.0</tspan>
+  </text>
 
-  <!-- Bottom Published Synthetic Benchmark Strip -->
-  <g transform="translate(32, 356)">
-    <rect x="0" y="0" width="896" height="90" rx="12" fill="#FFFDF9" stroke="#AEBD9A" stroke-width="1.5" />
-    <text x="18" y="23" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">PUBLISHED SYNTHETIC SPECIFICATION BENCHMARK (50 POSITIVE SCENARIOS + 25 NEGATIVE CONTROLS · ZERO API KEYS)</text>
+  <g transform="translate(0, 91)">
+    <text x="742" y="16" text-anchor="end" fill="#4E444F" font-family="Georgia, Times New Roman, serif" font-size="13.5" font-style="italic">
+      7 computational memory &amp; reasoning mechanisms + 1 deterministic outbound execution veto
+    </text>
+    <rect x="758" y="0" width="340" height="24" rx="12" fill="#F2E0DC" stroke="#DFC2BC" stroke-width="1" />
+    <text x="928" y="16" text-anchor="middle" fill="#5C2332" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">50/50 positive passed  |  25/25 negative controls</text>
+  </g>
 
-    <g transform="translate(18, 35)">
-      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
-      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">50/50 Passed</text>
-      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">5 Test Categories</text>
+  <!-- Left Comparison Card: Flat Vector & Unsigned Graph Baselines -->
+  <g transform="translate(42, 130)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="448" height="330" rx="20" fill="url(#leftCardBg)" stroke="#E3D9CA" stroke-width="1.5" />
+
+    <!-- Card Header Pill -->
+    <g transform="translate(18, 16)">
+      <rect x="0" y="0" width="298" height="28" rx="14" fill="#EAE0D3" />
+      <g transform="translate(12, 7)" stroke="#4C3B4C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="8,1 15,4.5 8,8 1,4.5" />
+        <polyline points="1,8.5 8,12 15,8.5" />
+        <polyline points="1,12 8,15.5 15,12" />
+      </g>
+      <text x="36" y="18" fill="#3B313C" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">FLAT VECTOR &amp; UNSIGNED GRAPH BASELINES</text>
     </g>
-    <g transform="translate(192, 35)">
-      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
-      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">25/25 Controls</text>
-      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">0/25 False Positives</text>
+
+    <!-- Row 1: Snowflake / Static Weights -->
+    <g transform="translate(18, 60)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#F1E7DB" stroke="#DFD2C2" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#62385E" stroke-width="1.5" fill="none" stroke-linecap="round">
+        <line x1="8" y1="1" x2="8" y2="15" />
+        <line x1="1" y1="8" x2="15" y2="8" />
+        <line x1="3" y1="3" x2="13" y2="13" />
+        <line x1="13" y1="3" x2="3" y2="13" />
+        <circle cx="8" cy="8" r="2" fill="#62385E" />
+      </g>
+      <text x="42" y="14" fill="#1B151C" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">1. Static Weights (Zero Path Reinforcement)</text>
+      <text x="42" y="30" fill="#5D535E" font-family="Inter, Segoe UI, sans-serif" font-size="11">Approvals and corrections never rewire multi-hop paths.</text>
     </g>
-    <g transform="translate(366, 35)">
-      <rect x="0" y="0" width="164" height="40" rx="8" fill="#F3ECF3" />
-      <text x="82" y="16" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">0/10 Disclosed</text>
-      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Outbound Veto Suite</text>
+
+    <!-- Row 2: Stacked Chunks / Undirected Retrieval -->
+    <g transform="translate(18, 118)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#F1E7DB" stroke="#DFD2C2" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#62385E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="8,1 15,4.5 8,8 1,4.5" />
+        <polyline points="1,8.5 8,12 15,8.5" />
+        <polyline points="1,12 8,15.5 15,12" />
+      </g>
+      <text x="42" y="14" fill="#1B151C" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">2. Undirected Chunks (5/50 Baseline Recall)</text>
+      <text x="42" y="30" fill="#5D535E" font-family="Inter, Segoe UI, sans-serif" font-size="11">Blurs root causes with trivia and excites old choices.</text>
     </g>
-    <g transform="translate(540, 35)">
-      <rect x="0" y="0" width="164" height="40" rx="8" fill="#F3ECF3" />
-      <text x="82" y="16" text-anchor="middle" fill="#4C2B4B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">7 + 1 Stack</text>
-      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Memory + Governance</text>
+
+    <!-- Row 3: Alert Shield / Prompt-Only Privacy -->
+    <g transform="translate(18, 176)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#F1E7DB" stroke="#DFD2C2" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#8F3A3A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 8 1 L 14 3.5 V 8.5 C 14 12 11.2 14.3 8 15.5 C 4.8 14.3 2 12 2 8.5 V 3.5 Z" />
+        <line x1="8" y1="5.5" x2="8" y2="9.2" />
+        <circle cx="8" cy="11.8" r="0.8" fill="#8F3A3A" />
+      </g>
+      <text x="42" y="14" fill="#1B151C" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">3. Prompt-Only Privacy (0/10 Outbound Veto)</text>
+      <text x="42" y="30" fill="#5D535E" font-family="Inter, Segoe UI, sans-serif" font-size="11">No deterministic post-draft recipient boundary check.</text>
     </g>
-    <g transform="translate(714, 35)">
-      <rect x="0" y="0" width="164" height="40" rx="8" fill="#EEF3E8" />
-      <text x="82" y="16" text-anchor="middle" fill="#2F4023" font-family="JetBrains Mono, monospace" font-size="11" font-weight="800">5/5 Trials</text>
-      <text x="82" y="31" text-anchor="middle" fill="#5E525F" font-family="Inter, sans-serif" font-size="9.5">Deterministic Local Run</text>
+
+    <!-- Row 4: Notepad / Destructive Overwrite -->
+    <g transform="translate(18, 234)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#F1E7DB" stroke="#DFD2C2" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#62385E" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="12" height="13" rx="2" />
+        <line x1="5" y1="6" x2="11" y2="6" />
+        <line x1="5" y1="9.5" x2="11" y2="9.5" />
+        <line x1="5" y1="12.5" x2="8.5" y2="12.5" />
+      </g>
+      <text x="42" y="14" fill="#1B151C" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">4. Destructive Overwrite (0/10 Replay &amp; Cuts)</text>
+      <text x="42" y="30" fill="#5D535E" font-family="Inter, Segoe UI, sans-serif" font-size="11">Cannot sever dependencies, replay dates, or fire cues.</text>
+    </g>
+
+    <!-- Bottom Baseline Result Pill -->
+    <rect x="18" y="286" width="412" height="28" rx="14" fill="#F2DFDA" stroke="#DFC2BA" stroke-width="1" />
+    <text x="224" y="304" text-anchor="middle" fill="#4D2222" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">BASELINE RESULT: 5/50 positive passed  &#183;  4 to 5 clarifying turns</text>
+  </g>
+
+  <!-- Centerpiece: Illuminated Multi-Lobe Neural Brain & Orbital Aura -->
+  <g transform="translate(640, 295)">
+    <!-- Concentric Translucent Aura Rings -->
+    <circle cx="0" cy="0" r="126" fill="#FFFFFF" fill-opacity="0.34" stroke="#E2D5E0" stroke-width="1.4" />
+    <circle cx="0" cy="0" r="106" fill="none" stroke="#DFC8CE" stroke-width="1" stroke-dasharray="4,5" />
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#E9C79B" stroke-width="1" opacity="0.55" />
+
+    <!-- Bridge Synaptic Beams into Right Exogram Card -->
+    <path d="M 96 -18 Q 124 -24 150 -16" fill="none" stroke="#B67AB6" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.65" />
+    <path d="M 100 0 L 150 0" fill="none" stroke="#E4A75A" stroke-width="2" stroke-dasharray="5,4" opacity="0.85" />
+    <path d="M 96 18 Q 124 24 150 16" fill="none" stroke="#B67AB6" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.65" />
+    <path d="M -150 0 L -102 0" fill="none" stroke="#C8B9C6" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.7" />
+
+    <!-- Sculpted Side-Profile Anatomical Vector Brain -->
+    <g transform="scale(1.06)" filter="url(#brainShadow)">
+      <!-- Brainstem Base -->
+      <path d="M 3 44 C 13 44, 21 48, 19 62 C 17 74, 14 83, 10 86 C 6 88, 3 81, 3 70 C 3 60, -1 52, -5 46 Z" fill="url(#brainCerebellumGrad)" stroke="#D9B4DC" stroke-opacity="0.45" stroke-width="1" />
+
+      <!-- Striated Cerebellum (Lower Right) -->
+      <path d="M 20 35 C 44 30, 74 34, 78 49 C 80 61, 65 71, 44 71 C 28 71, 18 62, 16 49 Z" fill="url(#brainCerebellumGrad)" stroke="#DFBCE2" stroke-opacity="0.5" stroke-width="1.1" />
+      <path d="M 26 44 Q 50 40 72 47" fill="none" stroke="#F4D7EE" stroke-opacity="0.34" stroke-width="1.1" />
+      <path d="M 24 52 Q 48 49 72 54" fill="none" stroke="#F4D7EE" stroke-opacity="0.32" stroke-width="1.1" />
+      <path d="M 27 60 Q 48 58 66 62" fill="none" stroke="#F4D7EE" stroke-opacity="0.28" stroke-width="1" />
+
+      <!-- Main Multi-Lobe Cerebral Cortex (Subtle Gyral Rim Contour) -->
+      <path d="M -98 10 C -103 -6, -98 -24, -88 -38 C -82 -50, -68 -61, -54 -66 C -42 -75, -22 -79, -4 -77 C 10 -80, 28 -77, 42 -70 C 60 -66, 77 -54, 86 -40 C 96 -28, 101 -14, 99 -2 C 102 14, 94 31, 78 39 C 64 45, 42 44, 18 39 C 6 47, -14 54, -36 51 C -56 49, -74 39, -86 28 C -94 22, -97 16, -98 10 Z" fill="url(#brainCortexGrad)" stroke="#EBC9EE" stroke-opacity="0.65" stroke-width="1.5" />
+
+      <!-- Top-Left Specular Mineral Highlight -->
+      <path d="M -78 -30 C -60 -58, -22 -70, 22 -66 C -16 -60, -52 -46, -72 -18 Z" fill="#F8E4FA" fill-opacity="0.22" />
+
+      <!-- Sculptural Cortical Gyri & Sulci Fold Contours -->
+      <g fill="none" stroke="#FBE9D8" stroke-opacity="0.32" stroke-width="1.8" stroke-linecap="round">
+        <!-- Lateral Sylvian Fissure & Temporal Ridge -->
+        <path d="M -56 26 C -34 12, -8 10, 24 18 C 44 23, 62 18, 76 6" />
+        <path d="M -48 39 C -24 38, -2 34, 22 30" />
+        <!-- Frontal Lobe Gyri -->
+        <path d="M -86 -4 C -74 -18, -54 -22, -38 -14 C -26 -8, -32 6, -50 10" />
+        <path d="M -76 -30 C -58 -44, -36 -46, -20 -34" />
+        <path d="M -54 -56 C -36 -60, -18 -54, -8 -40" />
+        <!-- Central & Parietal Sulci -->
+        <path d="M -14 -72 C -8 -50, -12 -26, -22 -6" />
+        <path d="M 10 -70 C 16 -48, 8 -26, -2 -10" />
+        <path d="M 34 -64 C 46 -46, 38 -24, 22 -14" />
+        <!-- Occipital Folds -->
+        <path d="M 60 -50 C 76 -36, 78 -14, 62 -2" />
+        <path d="M 46 -32 C 62 -24, 66 -8, 52 8" />
+        <path d="M 80 -18 C 90 -4, 86 16, 70 28" />
+      </g>
+    </g>
+
+    <!-- Radiant Hippocampal / Thalamic Core Bloom -->
+    <circle cx="-4" cy="4" r="52" fill="url(#coreBloom)" />
+
+    <!-- Glowing Amber-Gold Neural Axon Tracts -->
+    <g filter="url(#neuralGlow)" fill="none" stroke-linecap="round">
+      <!-- Outer Warm Bloom Pass -->
+      <g stroke="#F6B856" stroke-width="3" stroke-opacity="0.46">
+        <path d="M -4 4 C -28 -6, -54 -14, -78 -10" />
+        <path d="M -4 4 C -24 -16, -44 -36, -58 -48" />
+        <path d="M -4 4 C -10 -22, -16 -46, -12 -62" />
+        <path d="M -4 4 C 12 -18, 28 -40, 36 -54" />
+        <path d="M -4 4 C 24 -12, 54 -22, 78 -18" />
+        <path d="M -4 4 C 26 2, 58 8, 82 14" />
+        <path d="M -4 4 C 18 18, 42 28, 60 30" />
+        <path d="M -4 4 C -22 18, -46 28, -68 24" />
+        <path d="M -4 4 C 14 24, 34 42, 48 52" />
+        <path d="M -58 -48 Q -34 -56 -12 -62" />
+        <path d="M -12 -62 Q 14 -64 36 -54" />
+        <path d="M 36 -54 Q 62 -40 78 -18" />
+        <path d="M -78 -10 Q -74 10 -68 24" />
+      </g>
+      <!-- Sharp Luminous Filament Core -->
+      <g stroke="url(#axonGold)" stroke-width="1.45" stroke-opacity="0.95">
+        <path d="M -4 4 C -28 -6, -54 -14, -78 -10" />
+        <path d="M -4 4 C -24 -16, -44 -36, -58 -48" />
+        <path d="M -4 4 C -10 -22, -16 -46, -12 -62" />
+        <path d="M -4 4 C 12 -18, 28 -40, 36 -54" />
+        <path d="M -4 4 C 24 -12, 54 -22, 78 -18" />
+        <path d="M -4 4 C 26 2, 58 8, 82 14" />
+        <path d="M -4 4 C 18 18, 42 28, 60 30" />
+        <path d="M -4 4 C -22 18, -46 28, -68 24" />
+        <path d="M -4 4 C 14 24, 34 42, 48 52" />
+      </g>
+
+      <!-- Firing Cortical Synaptic Nodes -->
+      <g>
+        <circle cx="-4" cy="4" r="6.5" fill="#F8C66A" fill-opacity="0.65" />
+        <circle cx="-4" cy="4" r="3.4" fill="#FFFDF4" />
+        <circle cx="-78" cy="-10" r="4.5" fill="#F6BC60" fill-opacity="0.55" /><circle cx="-78" cy="-10" r="2.2" fill="#FFF8E2" />
+        <circle cx="-58" cy="-48" r="4.5" fill="#F6BC60" fill-opacity="0.55" /><circle cx="-58" cy="-48" r="2.2" fill="#FFF8E2" />
+        <circle cx="-12" cy="-62" r="4.8" fill="#F6BC60" fill-opacity="0.55" /><circle cx="-12" cy="-62" r="2.3" fill="#FFF8E2" />
+        <circle cx="36" cy="-54" r="4.8" fill="#F6BC60" fill-opacity="0.55" /><circle cx="36" cy="-54" r="2.3" fill="#FFF8E2" />
+        <circle cx="78" cy="-18" r="4.5" fill="#F6BC60" fill-opacity="0.55" /><circle cx="78" cy="-18" r="2.2" fill="#FFF8E2" />
+        <circle cx="82" cy="14" r="4.2" fill="#F6BC60" fill-opacity="0.55" /><circle cx="82" cy="14" r="2.1" fill="#FFF8E2" />
+        <circle cx="60" cy="30" r="4" fill="#F6BC60" fill-opacity="0.5" /><circle cx="60" cy="30" r="2" fill="#FFF8E2" />
+        <circle cx="-68" cy="24" r="4.2" fill="#F6BC60" fill-opacity="0.55" /><circle cx="-68" cy="24" r="2.1" fill="#FFF8E2" />
+        <circle cx="48" cy="52" r="3.8" fill="#F6BC60" fill-opacity="0.5" /><circle cx="48" cy="52" r="1.9" fill="#FFF8E2" />
+        <circle cx="-38" cy="-14" r="3.2" fill="#FFF3D0" />
+        <circle cx="28" cy="-14" r="3.2" fill="#FFF3D0" />
+        <circle cx="34" cy="12" r="3.2" fill="#FFF3D0" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Comparison Card: Exogram v9.0 (7 + 1 Architecture) -->
+  <g transform="translate(790, 130)" filter="url(#plumShadow)">
+    <rect x="0" y="0" width="448" height="330" rx="20" fill="url(#plumCardBg)" stroke="#8F578E" stroke-width="1.6" />
+
+    <!-- Card Header Pill -->
+    <g transform="translate(18, 16)">
+      <rect x="0" y="0" width="272" height="28" rx="14" fill="#361437" stroke="#7E4A7D" stroke-width="1" />
+      <g transform="translate(12, 6)" stroke="#F6C16B" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <circle cx="8" cy="8" r="6" />
+        <circle cx="8" cy="8" r="1.8" fill="#F6C16B" />
+        <line x1="8" y1="2" x2="8" y2="5.5" />
+        <line x1="3" y1="11" x2="6" y2="9.2" />
+        <line x1="13" y1="11" x2="10" y2="9.2" />
+      </g>
+      <text x="36" y="18" fill="#F7ECF7" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.5">EXOGRAM v9.0 (7 + 1 ARCHITECTURE)</text>
+    </g>
+
+    <!-- Row 1: Directed Causal Nodes + Path Credit -->
+    <g transform="translate(18, 60)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#3F1B40" stroke="#7B487B" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#F6C16B" stroke-width="1.5" fill="none" stroke-linecap="round">
+        <circle cx="3" cy="8" r="2" fill="#F6C16B" />
+        <circle cx="13" cy="3.5" r="2" />
+        <circle cx="13" cy="12.5" r="2" />
+        <line x1="5" y1="7.2" x2="11" y2="4.4" />
+        <line x1="5" y1="8.8" x2="11" y2="11.6" />
+      </g>
+      <text x="42" y="14" fill="#FCF9F5" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">1. Directional Causal Edges + Path Credit</text>
+      <text x="42" y="30" fill="#DAC7DB" font-family="Inter, Segoe UI, sans-serif" font-size="11">0.62x reverse damping + 0.45x upstream credit.</text>
+    </g>
+
+    <!-- Row 2: Inhibitory Pulse Wave + Sparse Competition -->
+    <g transform="translate(18, 118)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#3F1B40" stroke="#7B487B" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#F6C16B" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="1,9 4,9 6,3 9,13 11,7 15,7" />
+      </g>
+      <text x="42" y="14" fill="#FCF9F5" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">2. Divisive -1 Inhibition + Top-24 Pruning</text>
+      <text x="42" y="30" fill="#DAC7DB" font-family="Inter, Segoe UI, sans-serif" font-size="11">Suppresses replaced choices (0 sibling side effects).</text>
+    </g>
+
+    <!-- Row 3: Verified Shield-Check + EAAP Hash -->
+    <g transform="translate(18, 176)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#3F1B40" stroke="#7B487B" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#F6C16B" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 8 1 L 14 3.5 V 8.5 C 14 12 11.2 14.3 8 15.5 C 4.8 14.3 2 12 2 8.5 V 3.5 Z" />
+        <polyline points="5.2,8.2 7.2,10.2 11,6.2" />
+      </g>
+      <text x="42" y="14" fill="#FCF9F5" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">3. Deterministic Outbound Veto + EAAP</text>
+      <text x="42" y="30" fill="#DAC7DB" font-family="Inter, Segoe UI, sans-serif" font-size="11">Redacts withheld facts (0/10 disclosed) + SHA-256.</text>
+    </g>
+
+    <!-- Row 4: Counterfactual Layers + AS OF + Triggers -->
+    <g transform="translate(18, 234)">
+      <rect x="0" y="2" width="30" height="30" rx="9" fill="#3F1B40" stroke="#7B487B" stroke-width="1" />
+      <g transform="translate(7, 9)" stroke="#F6C16B" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="8,1 15,4.5 8,8 1,4.5" />
+        <polyline points="1,8.5 8,12 15,8.5" />
+        <polyline points="1,12 8,15.5 15,12" />
+      </g>
+      <text x="42" y="14" fill="#FCF9F5" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">4. Counterfactual Cuts + AS OF + Triggers</text>
+      <text x="42" y="30" fill="#DAC7DB" font-family="Inter, Segoe UI, sans-serif" font-size="11">Severs dependencies, replays dates, fires future cues.</text>
+    </g>
+
+    <!-- Bottom Exogram Result Pill -->
+    <rect x="18" y="286" width="412" height="28" rx="14" fill="#39173A" stroke="#D89E60" stroke-width="1.2" />
+    <text x="224" y="304" text-anchor="middle" fill="#FFF7EA" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">V9.0 RESULT: 50/50 positive  &#183;  25/25 controls  &#183;  1-shot runbooks</text>
+  </g>
+
+  <!-- Bottom Reproducible Specification Benchmark Bar -->
+  <g transform="translate(42, 478)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="1196" height="138" rx="20" fill="#FAF6F0" stroke="#E2D8C9" stroke-width="1.5" />
+
+    <!-- Header Row -->
+    <g transform="translate(22, 14)">
+      <rect x="0" y="7" width="3.5" height="7" rx="1" fill="#6D316B" />
+      <rect x="5.5" y="4" width="3.5" height="10" rx="1" fill="#6D316B" />
+      <rect x="11" y="1" width="3.5" height="13" rx="1" fill="#6D316B" />
+      <text x="24" y="12.5" fill="#231A24" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="0.6">REPRODUCIBLE SPECIFICATION BENCHMARK</text>
+      <line x1="306" y1="2" x2="306" y2="15" stroke="#CBBEC9" stroke-width="1.4" />
+      <text x="320" y="12.5" fill="#675A68" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.4">75 DETERMINISTIC CHECKS, 2 EXECUTED BASELINES, ZERO API KEYS</text>
+      <text x="1152" y="12.5" text-anchor="end" fill="#7D6F7E" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-style="italic">Synthetic spec suite (RFC-0004)</text>
+    </g>
+
+    <!-- 5 Mineral KPI Cards (5 * 220 + 4 * 14 + 40 = 1196 exact) -->
+    <!-- KPI 1: 50/50 Positive Passed -->
+    <g transform="translate(20, 44)">
+      <rect x="0" y="0" width="220" height="78" rx="14" fill="url(#kpiCardBg)" stroke="#DED3C3" stroke-width="1.2" />
+      <g transform="translate(18, 22)" stroke="#68255D" stroke-width="2" fill="none" stroke-linecap="round">
+        <circle cx="15" cy="15" r="13" />
+        <circle cx="15" cy="15" r="7.5" />
+        <circle cx="15" cy="15" r="2.2" fill="#68255D" />
+        <line x1="21" y1="9" x2="29" y2="1" />
+      </g>
+      <text x="64" y="32" fill="#1F1620" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">50/50</text>
+      <text x="64" y="49" fill="#3B2F3C" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700">Positive Passed</text>
+      <text x="64" y="64" fill="#6E626F" font-family="Inter, Segoe UI, sans-serif" font-size="10">vs 5/50 baselines</text>
+    </g>
+
+    <!-- KPI 2: 25/25 Negative Controls -->
+    <g transform="translate(254, 44)">
+      <rect x="0" y="0" width="220" height="78" rx="14" fill="url(#kpiCardBg)" stroke="#DED3C3" stroke-width="1.2" />
+      <g transform="translate(18, 22)" stroke="#8F5733" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 15 2 L 26 6.5 V 15.5 C 26 22 21 26.2 15 28.5 C 9 26.2 4 22 4 15.5 V 6.5 Z" />
+        <polyline points="10,15.5 13.5,19 20.5,12" />
+      </g>
+      <text x="64" y="32" fill="#1F1620" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">25/25</text>
+      <text x="64" y="49" fill="#3B2F3C" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700">Negative Controls</text>
+      <text x="64" y="64" fill="#6E626F" font-family="Inter, Segoe UI, sans-serif" font-size="10">0 false-positive hits</text>
+    </g>
+
+    <!-- KPI 3: 0/10 Disclosures -->
+    <g transform="translate(488, 44)">
+      <rect x="0" y="0" width="220" height="78" rx="14" fill="url(#kpiCardBg)" stroke="#DED3C3" stroke-width="1.2" />
+      <g transform="translate(18, 22)" stroke="#68255D" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="13" width="18" height="14" rx="3" />
+        <path d="M 10 13 V 8.5 A 5 5 0 0 1 20 8.5 V 13" />
+        <circle cx="15" cy="20" r="1.8" fill="#68255D" />
+      </g>
+      <text x="64" y="32" fill="#1F1620" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">0/10</text>
+      <text x="64" y="49" fill="#3B2F3C" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700">Disclosures</text>
+      <text x="64" y="64" fill="#6E626F" font-family="Inter, Segoe UI, sans-serif" font-size="10">0/5 false redactions</text>
+    </g>
+
+    <!-- KPI 4: 7 + 1 Architecture -->
+    <g transform="translate(722, 44)">
+      <rect x="0" y="0" width="220" height="78" rx="14" fill="url(#kpiCardBg)" stroke="#DED3C3" stroke-width="1.2" />
+      <g transform="translate(18, 22)" stroke="#68255D" stroke-width="2" fill="none" stroke-linecap="round">
+        <circle cx="15" cy="7" r="3.2" />
+        <circle cx="6.5" cy="22" r="3.2" />
+        <circle cx="23.5" cy="22" r="3.2" />
+        <line x1="13.2" y1="9.8" x2="8.2" y2="19" />
+        <line x1="16.8" y1="9.8" x2="21.8" y2="19" />
+        <line x1="9.8" y1="22" x2="20.2" y2="22" />
+      </g>
+      <text x="64" y="32" fill="#1F1620" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800">7 + 1</text>
+      <text x="64" y="49" fill="#3B2F3C" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700">4-Layer Stack</text>
+      <text x="64" y="64" fill="#6E626F" font-family="Inter, Segoe UI, sans-serif" font-size="10">7 memory + 1 veto</text>
+    </g>
+
+    <!-- KPI 5: 0.018 ms Local V8 Compute -->
+    <g transform="translate(956, 44)">
+      <rect x="0" y="0" width="220" height="78" rx="14" fill="url(#kpiCardBg)" stroke="#DED3C3" stroke-width="1.2" />
+      <g transform="translate(18, 22)" stroke="#B56A28" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="16,2 6,16 14,16 12,28 24,13 16,13" />
+      </g>
+      <text x="60" y="32" fill="#1F1620" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="800">0.018 ms</text>
+      <text x="60" y="49" fill="#3B2F3C" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="700">Local V8 Compute</text>
+      <text x="60" y="64" fill="#6E626F" font-family="Inter, Segoe UI, sans-serif" font-size="10">p50 standalone (5/5)</text>
     </g>
   </g>
 </svg>
