@@ -10,7 +10,7 @@
 > **Want the live conversational AI workspace?** Try Free Forever (`$0`) at **[exogram.ai](https://exogram.ai)**. Looking for the optional Python/TypeScript SDK or local SQLite MCP bridge for Cursor and Claude? See **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
 
 <p align="center">
-  <img src="docs/assets/exogram-real-demo.webp" alt="Live Exogram.ai conversational AI and 6-hop neural network demo" width="100%" />
+  <img src="docs/assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace with 6-hop neural bridge, living bento cards, and interactive cost calculator" width="100%" />
 </p>
 
 <p align="center">
