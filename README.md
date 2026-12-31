@@ -1,29 +1,29 @@
 # Exogram Protocol (`RFC-0001`)
 
-**The open architecture behind [Exogram.ai](https://exogram.ai): one encrypted personal memory across ChatGPT, Claude, Gemini, and your desktop, with explicit approval before AI sends or changes anything.**
+**The open architecture behind [Exogram.ai](https://exogram.ai): a complete conversational AI workspace routing 16 top AI models, 3-stage parallel swarms, 30+ interactive Living Tiles, permanent 5-layer learning, and live screen/desktop action with explicit approval.**
 
 [![Status: Active Spec (Dec 2026)](https://img.shields.io/badge/Spec-v5.2_(Dec_2026)-059669?style=for-the-badge)](https://exogram.ai)
 [![Live Workspace](https://img.shields.io/badge/Live_App-exogram.ai-4C2B4B?style=for-the-badge)](https://exogram.ai/dashboard/chat)
 [![Python & TS SDK](https://img.shields.io/badge/SDK-exogram--sdk-2563eb?style=for-the-badge)](https://github.com/Richard-Ewing/exogram-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-201B20?style=for-the-badge)](./LICENSE)
 
-> **Want to run it locally in 30 seconds?** Install the Python/TypeScript SDK or local SQLite MCP server from **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)** (`pip install exogram` or `uvx mcp-server-exogram --local`).
+> **Want the live conversational AI workspace?** Try Free Forever (`$0`) at **[exogram.ai](https://exogram.ai)**. Looking for the optional Python/TypeScript SDK or local SQLite MCP bridge for Cursor and Claude? See **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)**.
 
 <p align="center">
-  <img src="docs/assets/knowledge-graph-viz.png" alt="Exogram Workspace and Personal Memory Graph" width="100%" />
+  <img src="docs/assets/knowledge-graph-viz.png" alt="Exogram Conversational AI Workspace and 5-Layer Learning Brain" width="100%" />
 </p>
 
-## Why Exogram Exists (In Plain English)
+## What Exogram Actually Is (In Plain English)
 
-Every AI chat tool suffers from the same daily friction: close the tab or switch from ChatGPT to Claude to Gemini, and you start over from zero. You re-explain your team, your deadlines, your home logistics, and half-finished plans. If you paste personal context into whatever window is open, you lose track of which model saw what. And when the model finishes, it dumps a wall of dead Markdown that still leaves you doing the actual clicking and cleanup.
+Most people first hear about Exogram as a memory plugin, then realize they are still paying $80 a month for four separate chatbots that forget everything, stall on 20 clarifying questions, and leave them babysitting tabs.
 
-**[Exogram.ai](https://exogram.ai)** fixes that with one encrypted personal memory vault and workspace that stays yours across work, people, and everyday life:
+**[Exogram.ai](https://exogram.ai)** is a complete conversational AI and multi-agent workspace built to replace that entire pile of shelfware under one roof (`$0` Free Forever or `$19/mo` Pro):
 
-1. **One memory you own (`Work`, `People`, `Life`):** Your facts, relationships, recurring dates, and active projects live in one encrypted graph connected to ChatGPT, Claude, Gemini, Cursor, and your desktop companion. If the AI saves a wrong assumption, click undo (`/api/memory/undo`) and it rolls back cleanly.
-2. **Private context never leaks into public lookups:** Anything touching your private vault stays on zero-retention paid Gemini 4 Hydrogen / Neon routes. Public web or places lookups pass through `stripVaultAndPiiFromPublicSubtask` before leaving the boundary.
-3. **Working cards instead of walls of dead text:** Answers render as editable drafts, checkable task boards, decision tables, runbooks, diagrams, and countdowns instead of static paragraphs you have to copy-paste out of chat.
-4. **Hard stop before real-world actions:** Before an agent edits your vault, sends an email, or touches your screen through the desktop companion, a sub-millisecond state-hash check (`0.07ms` $C_{tok}$) and explicit `[Approve Step]` / `[Take Over]` controls sit in front of the mutation.
-5. **Hard safety boundaries (Jan 2027 compliance):** Post-OAuth 18+ age gating, refresh-proof session timers, explicit non-human AI disclosures, and active 988 crisis intervention stops enforced directly in the runtime.
+1. **16-Provider Auto Router:** Stop bouncing between ChatGPT, Claude, Gemini, Perplexity, and Grok. Exogram routes each turn to the right model across 16 top AI providers (including Gemini 4 Hydrogen and Neon) over one shared context.
+2. **3-Stage Parallel Agent Swarms:** Instead of single-threaded loops that burn credits, specialist agents run in parallel. Private facts stay strictly on zero-data-retention routes while public scouts fetch live prices and verifiable sources (`stripVaultAndPiiFromPublicSubtask`).
+3. **30+ Interactive Living Tiles & One-Shot Runbooks:** Instead of dumping 2,000-word walls of text, Exogram resolves constraints in Turn 1 and renders editable runbooks, decision tables, checklists, diagrams, and email drafts right beside chat.
+4. **5-Layer Permanent Learning Brain & Ready For You Prep:** Tell Exogram once that a meeting moved or a preference changed and it sticks permanently across Work, Social, and Home (zero manual `CLAUDE.md` glue), with one-click undo (`/api/memory/undo`) and proactive briefings staged before you open chat.
+5. **Live Screen, Voice & Mac/Windows Desktop Companion + Safety Gates:** Share a single browser window with zero install for live voice help and on-screen Guide arrows, or pair the Mac/Windows companion with sub-millisecond state-hash checks (`0.07ms` $C_{tok}$), `[Approve Step]` / `[Take Over]` controls, post-OAuth 18+ gating, non-human disclosures, and active 988 crisis stops.
 
 ---
 
