@@ -1,14 +1,14 @@
 # Layer 4: A2UI Composable Living Tiles, Instinct Operator & `0.07ms` Action Boundaries
 
 > ### ⚡ The 2-Second Summary
-> An AI that knows you should get real work done—not just output text. **Layer 4** compiles verified turn context into **13 A2UI Composable Living Tiles**, validates every tile via **`validateTileSpecProvenance`**, protects the Memory Vault with the **Instinct Pre-Mutation Gate**, and governs external actions with **`[Approve Step]` / `[Take Over]`** sentinel controls and **`0.07ms`** state-hash tokens ($C_{tok}$).
+> An AI that knows you should get real work done - not just output text. **Layer 4** compiles verified turn context into **13 A2UI Composable Living Tiles**, validates every tile via **`validateTileSpecProvenance`**, protects the Memory Vault with the **Instinct Pre-Mutation Gate**, and governs external actions with **`[Approve Step]` / `[Take Over]`** sentinel controls and **`0.07ms`** state-hash tokens ($C_{tok}$).
 
 ---
 
 ## 1. Abstract
 
 Layer 4 is where reasoning becomes tangible output and governed action. In Master Plan v5, Layer 4 unites three deterministic subsystems:
-1. **A2UI Composable Living Tile Engine & Provenance Validator (`tile_spec_validator.ts`, `ag_ui_protocol.ts`):** Streams progressive, interactive UI components inline—including editorial SVG diagrams (`branded_diagram_tile`) and 30fps motion briefings (`hyperframes_video_tile`)—while blocking ungrounded prices, fabricated ratings, or placeholder checklists.
+1. **A2UI Composable Living Tile Engine & Provenance Validator (`tile_spec_validator.ts`, `ag_ui_protocol.ts`):** Streams progressive, interactive UI components inline - including editorial SVG diagrams (`branded_diagram_tile`) and 30fps motion briefings (`hyperframes_video_tile`) - while blocking ungrounded prices, fabricated ratings, or placeholder checklists.
 2. **Instinct Pre-Mutation Judgment Gate (`bhouvana/Instinct` in `instinct_operator.ts`):** Evaluates candidate memory writes (`evaluateInstinctPreMutationGate`) before they touch persistent storage.
 3. **Human-on-the-Loop Action Sentinel & `0.07ms` $C_{tok}$ Kernel (`Merit-Systems/OpenInstinct` & `mariagorskikh/open-instinct`):** Enforces `Household` vs. `Work` A2A boundaries, `[Approve Step]` / `[Take Over]` UI handoffs, and SHA-256 state-hash execution tokens.
 
@@ -22,7 +22,7 @@ Exogram renders **13 canonical Living Tile types** progressively via AG-UI JSON 
 | :--- | :--- | :--- |
 | **`action_draft`** | Outbound email, message, or invite with editable fields and 1-click approval. | Requires verified recipient/intent; binds execution to $C_{tok}$. |
 | **`checklist`** | Stateful multi-step execution board across turns. | Blocked on simple factual media lookups; requires actionable steps. |
-| **`decision_matrix`** | Weighted multi-option evaluation scorecard (0–100). | Enforces `Sourced` vs. `Estimated` badges on every metric cell. |
+| **`decision_matrix`** | Weighted multi-option evaluation scorecard (0-100). | Enforces `Sourced` vs. `Estimated` badges on every metric cell. |
 | **`curated_places`** | Local venue recommendations with maps & deep links. | Requires grounded venue attributes and sanitized URLs. |
 | **`comparison_table`** | Side-by-side structured matrix for specs or options. | Validates column parity and source attribution. |
 | **`retail_deals_tile`** | Product & retail deal comparison cards. | Blocks ungrounded prices or fabricated merchant discounts. |
@@ -40,7 +40,7 @@ If a foundation model emits a slightly malformed widget wrapper during streaming
 
 ## 3. Instinct Pre-Mutation Gate & `0.07ms` Action Verification
 
-Every mutation proposed by a kernel—whether writing a memory to the vault or invoking an external FastMCP connector—passes through a compiled deterministic gate in `<0.07ms`:
+Every mutation proposed by a kernel - whether writing a memory to the vault or invoking an external FastMCP connector - passes through a compiled deterministic gate in `<0.07ms`:
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐

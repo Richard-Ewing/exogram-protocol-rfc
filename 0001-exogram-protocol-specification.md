@@ -9,7 +9,7 @@
 ---
 
 > ### ⚡ The 2-Second Summary
-> **RFC 0001** defines the open standard for giving AI models an **Infinite-Hop Personal Neural Network** (`Work · People · Life`), a **Two-Tier Privacy Gateway** (`PERSONAL` vs. `PUBLIC_ONLY`), **A2UI Composable Living Tiles**, and **0.07ms Instinct Action Governance**—so your AI remembers your life across sessions, proves every claim with predicate-level citations, and executes real work safely.
+> **RFC 0001** defines the open standard for giving AI models an **Infinite-Hop Personal Neural Network** (`Work · People · Life`), a **Two-Tier Privacy Gateway** (`PERSONAL` vs. `PUBLIC_ONLY`), **A2UI Composable Living Tiles**, and **0.07ms Instinct Action Governance** - so your AI remembers your life across sessions, proves every claim with predicate-level citations, and executes real work safely.
 
 ---
 
@@ -34,7 +34,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 - **Personal Neural Network:** A living topological hypergraph partitioning user entities and claims across three interconnected spheres: `Work`, `People`, and `Life`.
 - **Infinite-Hop Associative Spreading Activation:** Iterative energy propagation across the entity graph with decay factor $\gamma = 0.72$ and inverse square-root hub degree damping $1/\sqrt{\text{deg}(v)}$.
 - **3-Horizon Episodic Memory:** Temporal classification of extracted claims into `ephemeral_episode` (36-hour `valid_until` TTL), `recurring_event` (`RRULE:FREQ=YEARLY`), or `durable_trait`.
-- **Subtask Data Policy (`PERSONAL` vs. `PUBLIC_ONLY`):** Strict routing boundary ensuring private vault context stays on zero-retention Paid Gemini 3.8 Flash / 2.5 Pro while public web/extraction subtasks are scrubbed via `stripVaultAndPiiFromPublicSubtask`.
+- **Subtask Data Policy (`PERSONAL` vs. `PUBLIC_ONLY`):** Strict routing boundary ensuring private vault context stays on zero-retention Paid Gemini 4 Hydrogen / Neon + gemini-decision-1 cortex while public web/extraction subtasks are scrubbed via `stripVaultAndPiiFromPublicSubtask`.
 - **6 Honest Kernels:** First-party specialist execution kernels (`Neural Graph Kernel`, `Generative UI Kernel`, `Live Web & Places Scout`, `Action & Draft Kernel`, `Analytical Synthesis Kernel`, `Grounded Citation Kernel`) governed by the 6-Point Agent Contract.
 - **Instinct Pre-Mutation Gate:** Deterministic pre-write judgment gate (`evaluateInstinctPreMutationGate`) that inspects candidate vault writes for contradictions, low-signal noise, or untrusted prompt injection before persistence.
 - **Execution Token ($C_{tok}$):** Cryptographic HS256 JWT binding an authorized tool or operator action to the exact SHA-256 context state hash ($\mathcal{H}_{state}$) and payload hash ($\mathcal{H}_{payload}$).
@@ -43,25 +43,25 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## 3. Core Architecture (Master Plan v5)
 
-### 3.1 Layer 1: Laya `<15ms` Deterministic Fast-Path & Two-Tier Inference Gateway
+### 3.1 Layer 1: Sub-15ms Deterministic Preflight & Two-Tier Inference Gateway
 
-Before invoking any foundation model, the **Laya System 1 Preflight** (`resolveDeterministicLayaUnderstanding`) resolves vault subjects, intent classification, sphere affinity (`Work`, `People`, `Life`), and retrieval queries in **under 15ms** directly in-memory over `profileDigest` and `priorTurns`, achieving a `<= 1.6s` P50 Time-To-First-Token (TTFT).
+Before invoking any foundation model, the **Preflight System 1 Preflight** (`resolveDeterministicPreflightUnderstanding`) resolves vault subjects, intent classification, sphere affinity (`Work`, `People`, `Life`), and retrieval queries in **under 15ms** directly in-memory over `profileDigest` and `priorTurns`, achieving a `<= 1.6s` P50 Time-To-First-Token (TTFT).
 
 Every inference subtask is classified under a mandatory **Subtask Data Policy**:
-- **`PERSONAL` Subtasks:** Vault-grounded synthesis, episodic memory consolidation, and scalar conflict resolution route exclusively to Paid Gemini 3.8 Flash (with extended thinking) and Gemini 2.5 Pro fallback under Zero Data Retention (ZDR).
+- **`PERSONAL` Subtasks:** Vault-grounded synthesis, episodic memory consolidation, and scalar conflict resolution route exclusively to Paid Gemini 4 Hydrogen (with extended thinking) and Gemini 4 Neon fallback under Zero Data Retention (ZDR).
 - **`PUBLIC_ONLY` Subtasks:** Public web lookups, place verification, and structured page extractions pass through `stripVaultAndPiiFromPublicSubtask` and `compressPublicContextTokens` before routing to the multi-provider pool.
 
-### 3.2 Layer 2: 6-Point Agent Contract, 6 Honest Kernels & 8–12 Semantic Tool Selector
+### 3.2 Layer 2: 6-Point Agent Contract, 6 Honest Kernels & 8-12 Semantic Tool Selector
 
 Exogram never exposes bloated 50-tool arrays or black-box third-party bots. Instead:
-1. **Semantic 8–12 Tool Selector (`tool_discovery.ts`):** Every turn scopes outbound declarations to **5 core meta-tools** (`render_live_widget`, `search_memory_vault`, `update_memory_vault`, `find_tool`, `extract_public_page_records`) plus **5–7 semantically matched domain tools** ($\le 12$ total tools per turn). Every tool output is wrapped in a normalized provenance envelope flagging `provenance.untrusted_content` and `residual_unknowns`.
+1. **Semantic 8-12 Tool Selector (`tool_discovery.ts`):** Every turn scopes outbound declarations to **5 core meta-tools** (`render_live_widget`, `search_memory_vault`, `update_memory_vault`, `find_tool`, `extract_public_page_records`) plus **5-7 semantically matched domain tools** ($\le 12$ total tools per turn). Every tool output is wrapped in a normalized provenance envelope flagging `provenance.untrusted_content` and `residual_unknowns`.
 2. **The 6 Honest First-Party Kernels (`agent_swarm_router.ts`):**
-   - `Neural Graph Kernel` — Traverses the Infinite-Hop Personal Neural Network and resolves scalar conflicts.
-   - `Generative UI Kernel` — Compiles and validates A2UI Composable Living Tiles.
-   - `Live Web & Places Scout` — Executes PII-scrubbed public web and venue verification.
-   - `Action & Draft Kernel` — Prepares governed email drafts, calendar events, and Instinct browser errands.
-   - `Analytical Synthesis Kernel` — Performs deep multi-constraint tradeoff and decision-matrix synthesis.
-   - `Grounded Citation Kernel` — Enforces claim-predicate entailment (`scoreClaimPredicateEntailment`) and post-synthesis citation verification (`verifyAgentContributionsAgainstTurnOutput`). Only kernels whose retrieved facts are genuinely cited in the final turn output earn the `Complete · Cited` status badge.
+   - `Neural Graph Kernel` - Traverses the Infinite-Hop Personal Neural Network and resolves scalar conflicts.
+   - `Generative UI Kernel` - Compiles and validates A2UI Composable Living Tiles.
+   - `Live Web & Places Scout` - Executes PII-scrubbed public web and venue verification.
+   - `Action & Draft Kernel` - Prepares governed email drafts, calendar events, and Instinct browser errands.
+   - `Analytical Synthesis Kernel` - Performs deep multi-constraint tradeoff and decision-matrix synthesis.
+   - `Grounded Citation Kernel` - Enforces claim-predicate entailment (`scoreClaimPredicateEntailment`) and post-synthesis citation verification (`verifyAgentContributionsAgainstTurnOutput`). Only kernels whose retrieved facts are genuinely cited in the final turn output earn the `Complete · Cited` status badge.
 
 ### 3.3 Layer 3: Infinite-Hop Personal Neural Network & 3-Horizon Episodic Memory
 
@@ -74,7 +74,7 @@ $$
 $$
 
 Where:
-- $\mathbf{s}_0$ is the initial seed activation vector anchored on the user's self-node and Laya-resolved entities.
+- $\mathbf{s}_0$ is the initial seed activation vector anchored on the user's self-node and Preflight-resolved entities.
 - $\gamma = 0.72$ is the associative spreading decay factor across multi-hop edges until convergence.
 - $D^{-1/2} A D^{-1/2}$ applies symmetric spectral degree normalization so high-degree hub nodes (such as the user's primary company or city) cannot flood unrelated personal turns.
 
@@ -106,15 +106,15 @@ $$
 ```mermaid
 sequenceDiagram
     participant User as User
-    participant Laya as Layer 1 (Laya <15ms + Two-Tier Gateway)
+    participant Preflight as Layer 1 (Preflight <15ms + Two-Tier Gateway)
     participant Swarm as Layer 2 (6 Honest Kernels + 8-12 Tools)
     participant Graph as Layer 3 (Infinite-Hop Neural Network)
     participant Gate as Layer 4 (Instinct Gate + A2UI Validator)
     participant Target as External Connector / Vault
 
-    User->>Laya: Natural human prompt (Zero Prompt Engineering)
-    Laya->>Laya: Resolve entities, sphere & PERSONAL vs PUBLIC_ONLY policy (<15ms)
-    Laya->>Graph: Seed Infinite-Hop Spreading Activation (decay=0.72) + Spectral PPR
+    User->>Preflight: Natural human prompt (Zero Prompt Engineering)
+    Preflight->>Preflight: Resolve entities, sphere & PERSONAL vs PUBLIC_ONLY policy (<15ms)
+    Preflight->>Graph: Seed Infinite-Hop Spreading Activation (decay=0.72) + Spectral PPR
     Graph-->>Swarm: Conflict-superseded context + 3-Horizon episodic claims + State Hash
     Swarm->>Swarm: Execute scoped tools & synthesize response + Living Tile specs
     Swarm->>Gate: Validate Living Tile provenance & verify kernel citations
@@ -143,10 +143,10 @@ sequenceDiagram
 
 ## 6. Reference Benchmarks
 
-- **`< 15ms`** Laya System 1 deterministic in-memory preflight latency
+- **`< 15ms`** Preflight System 1 deterministic in-memory preflight latency
 - **`<= 1.6s`** P50 Time-To-First-Token (TTFT) on vault-grounded turns
 - **`0.07ms`** deterministic Instinct & $C_{tok}$ policy evaluation latency
-- **`<= 12`** outbound tool declarations per turn (5 core meta-tools + 5–7 semantic tools)
+- **`<= 12`** outbound tool declarations per turn (5 core meta-tools + 5-7 semantic tools)
 - **`100%`** post-synthesis citation verification (`verifyAgentContributionsAgainstTurnOutput`)
 
 **End of RFC 0001**

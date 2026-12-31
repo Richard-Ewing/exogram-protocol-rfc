@@ -8,7 +8,7 @@
 ---
 
 > ### ⚡ The 2-Second Summary
-> Standard chat logs only store raw text prompts and completions. **RFC-03** defines the cryptographically chained **`turn_traces`** and **Master Plan v5** audit schema—recording which of the **6 Honest Kernels** were genuinely cited, which context cards passed **`scoreClaimPredicateEntailment`**, every **`0.07ms` Instinct Gate** decision, and the **`/api/memory/undo`** rollback pointer.
+> Standard chat logs only store raw text prompts and completions. **RFC-03** defines the cryptographically chained **`turn_traces`** and **Master Plan v5** audit schema - recording which of the **6 Honest Kernels** were genuinely cited, which context cards passed **`scoreClaimPredicateEntailment`**, every **`0.07ms` Instinct Gate** decision, and the **`/api/memory/undo`** rollback pointer.
 
 ---
 
@@ -19,15 +19,15 @@ To guarantee epistemic transparency and instant reversibility, an AI runtime mus
 ## 2. The 9 Core Master Plan v5 Persistence Tables
 
 In production (`20261018_master_plan_v5_core_tables.sql`), the Exogram Auditable Ledger coordinates across 9 core operational tables:
-1. **`turn_traces`** — Append-only, SHA-256-chained per-turn execution telemetry, Laya `<15ms` timing, kernel citation verification, and `undo_cursor_id` pointers.
-2. **`ready_for_you_feed`** — Proactive, grounded briefings and occasion countdown cards synthesized from the Personal Neural Network.
-3. **`proactive_runs`** — Scheduled background consolidation, dream cycle deduplication, and `RRULE:FREQ=YEARLY` horizon evaluations.
-4. **`user_workspace_tiles`** — Stateful A2UI Living Tiles pinned or updated across turns.
-5. **`workspace_boards`** — Multi-tile project, household, and decision boards.
-6. **`tile_templates`** — Canonical schema definitions for the 13 A2UI Composable Living Tiles.
-7. **`tool_catalog`** — Semantic index powering the 8–12 Tool Selector (`tool_discovery.ts`).
-8. **`sandbox_tool_runs`** — Isolated execution logs for `open_generative_sandbox` and `extract_public_page_records` with `provenance.untrusted_content` envelopes.
-9. **`agent_instances`** — State and A2A trust scope (`Household` vs. `Work`) for the 6 Honest Kernels and Instinct Operator sessions.
+1. **`turn_traces`** - Append-only, SHA-256-chained per-turn execution telemetry, `<15ms` preflight timing, kernel citation verification, and `undo_cursor_id` pointers.
+2. **`ready_for_you_feed`** - Proactive, grounded briefings and occasion countdown cards synthesized from the Personal Neural Network.
+3. **`proactive_runs`** - Scheduled background consolidation, dream cycle deduplication, and `RRULE:FREQ=YEARLY` horizon evaluations.
+4. **`user_workspace_tiles`** - Stateful A2UI Living Tiles pinned or updated across turns.
+5. **`workspace_boards`** - Multi-tile project, household, and decision boards.
+6. **`tile_templates`** - Canonical schema definitions for the 13 A2UI Composable Living Tiles.
+7. **`tool_catalog`** - Semantic index powering the 8-12 Tool Selector (`tool_discovery.ts`).
+8. **`sandbox_tool_runs`** - Isolated execution logs for `open_generative_sandbox` and `extract_public_page_records` with `provenance.untrusted_content` envelopes.
+9. **`agent_instances`** - State and A2A trust scope (`Household` vs. `Work`) for the 6 Honest Kernels and Instinct Operator sessions.
 
 ---
 
@@ -40,7 +40,7 @@ In production (`20261018_master_plan_v5_core_tables.sql`), the Exogram Auditable
     "timestamp": "2026-10-19T22:20:00Z",
     "previous_hash": "sha256:a1b2c3d4e5f67890...",
     "entry_hash": "sha256:f0e9d8c7b6a54321...",
-    "laya_preflight": {
+    "deterministic_preflight": {
       "duration_ms": 9.2,
       "subtask_data_policy": "PERSONAL",
       "primary_sphere": "people",

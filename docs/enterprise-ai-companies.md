@@ -20,7 +20,7 @@ Exogram enforces hard cryptographic and structural boundaries between private li
 graph LR
     subgraph Personal & Workspace Boundary
         Vault[("Personal Neural Network<br/>(Work · People · Life)")]
-        Paid["Paid Gemini 3.8 Flash / 2.5 Pro<br/>(PERSONAL Subtasks · ZDR)"]
+        Paid["Paid Gemini 4 Hydrogen / Neon + gemini-decision-1 cortex<br/>(PERSONAL Subtasks · ZDR)"]
         Vault <--> Paid
     end
     
@@ -48,7 +48,7 @@ When `Live Web & Places Scout` or `extract_public_page_records` reads an externa
 
 ## 2. Related Specifications
 
-- **[Runnable SDK & FastMCP Repo](https://github.com/Richard-Ewing/exogram-sdk)** — Install via `pip install exogram` or `uvx mcp-server-exogram --local`.
-- **[RFC 0001: Core Protocol Specification](../0001-exogram-protocol-specification.md)** — Full Master Plan v5 specification.
-- **[RFC 0002: Intent-Based Permissioning & Scope Isolation](../0002-intent-based-permissioning.md)** — `PERSONAL` vs. `PUBLIC_ONLY` and `Household` vs. `Work` A2A boundaries.
-- **[RFC 0003: Cryptographic Execution Tokens ($C_{tok}$)](../0003-cryptographic-execution-tokens.md)** — Sentinel gates and `/api/memory/undo`.
+- **[Runnable SDK & FastMCP Repo](https://github.com/Richard-Ewing/exogram-sdk)** - Install via `pip install exogram` or `uvx mcp-server-exogram --local`.
+- **[RFC 0001: Core Protocol Specification](../0001-exogram-protocol-specification.md)** - Full Master Plan v5 specification.
+- **[RFC 0002: Intent-Based Permissioning & Scope Isolation](../0002-intent-based-permissioning.md)** - `PERSONAL` vs. `PUBLIC_ONLY` and `Household` vs. `Work` A2A boundaries.
+- **[RFC 0003: Cryptographic Execution Tokens ($C_{tok}$)](../0003-cryptographic-execution-tokens.md)** - Sentinel gates and `/api/memory/undo`.

@@ -34,7 +34,7 @@ This RFC defines the canonical `EXO-STATE` v5 JSON payload used by the Exogram R
     "version": "5.0.0",
     "state_hash": "sha256:b8f1e40a2c9d8e7b6a5f4e3d2c1b0a9f...",
     "user_id": "usr_9f8e7d6c",
-    "laya_preflight_ms": 8.4,
+    "preflight_ms": 8.4,
     "subtask_data_policy": "PERSONAL",
     "active_sphere": "people",
     "graph_traversal": {

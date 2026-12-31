@@ -17,7 +17,7 @@ pip install exogram mcp-server-exogram
 ```
 
 ### Quickstart A: Zero-Signup Local Mode (SQLite WAL on Your Machine)
-Run the Infinite-Hop Personal Neural Network (`Work · People · Life`), 3-Horizon Episodic Memory, and `0.07ms` Instinct Action Governance entirely on-device—no cloud account required:
+Run the Infinite-Hop Personal Neural Network (`Work · People · Life`), 3-Horizon Episodic Memory, and `0.07ms` Instinct Action Governance entirely on-device - no cloud account required:
 
 ```python
 from exogram import Exogram
@@ -142,6 +142,6 @@ curl -X POST https://exogram.ai/api/memory/undo \
 
 ## Related Documentation
 
-- **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)** — Source code, examples, and test suite for the Python/TS SDK and FastMCP server.
-- **[RFC 0001: The Core Protocol Specification](../0001-exogram-protocol-specification.md)** — Full Master Plan v5 architecture.
-- **[Layer 4: A2UI Living Tiles & Instinct Action Boundaries](layer-4-action-boundaries.md)** — Tile schemas and $C_{tok}$ verification.
+- **[Richard-Ewing/exogram-sdk](https://github.com/Richard-Ewing/exogram-sdk)** - Source code, examples, and test suite for the Python/TS SDK and FastMCP server.
+- **[RFC 0001: The Core Protocol Specification](../0001-exogram-protocol-specification.md)** - Full Master Plan v5 architecture.
+- **[Layer 4: A2UI Living Tiles & Instinct Action Boundaries](layer-4-action-boundaries.md)** - Tile schemas and $C_{tok}$ verification.

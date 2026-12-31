@@ -9,7 +9,7 @@
 ---
 
 > ### ⚡ The 2-Second Summary
-> While an AI reasons or navigates a browser, underlying context can change—and some actions should never fire without your explicit sign-off. **RFC 0003** binds every approved action to a 2-second **Cryptographic Execution Token ($C_{tok}$)**, pairs consequential browser/connector steps with **`[Approve Step]` / `[Take Over]`** sentinel controls, and guarantees 1-click reversibility for memory mutations via **`/api/memory/undo`**.
+> While an AI reasons or navigates a browser, underlying context can change - and some actions should never fire without your explicit sign-off. **RFC 0003** binds every approved action to a 2-second **Cryptographic Execution Token ($C_{tok}$)**, pairs consequential browser/connector steps with **`[Approve Step]` / `[Take Over]`** sentinel controls, and guarantees 1-click reversibility for memory mutations via **`/api/memory/undo`**.
 
 ---
 
@@ -89,7 +89,7 @@ sequenceDiagram
         User->>Instinct: Handoff interactive session control to User
         Instinct-->>User: Agent yields control immediately; logs handoff state
     else Context Drifted (TOCTOU Mismatch)
-        Gate-->>User: HTTP 409 State Drift — refreshes tile with updated state
+        Gate-->>User: HTTP 409 State Drift - refreshes tile with updated state
     end
 ```
 

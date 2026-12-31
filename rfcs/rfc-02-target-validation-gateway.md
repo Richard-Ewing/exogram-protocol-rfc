@@ -91,7 +91,7 @@ When `Action & Draft Kernel` or `instinct_computer_tile` proposes an external si
 | Metric | Requirement | Production Benchmark |
 | :--- | :--- | :--- |
 | **Instinct & $C_{tok}$ Gate Latency** | `< 1.0ms` | **`0.07ms`** |
-| **Laya System 1 Preflight Latency** | `< 20ms` | **`< 15ms`** |
+| **Deterministic Preflight Latency** | `< 20ms` | **`< 15ms`** |
 | **LLM Calls in Safety Gate Path** | `0` | **`0`** |
 | **Post-Synthesis Citation Accuracy** | `100%` | **`100%`** (`verifyAgentContributionsAgainstTurnOutput`) |
 

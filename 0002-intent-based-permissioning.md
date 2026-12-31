@@ -29,19 +29,19 @@ Every turn entering the Exogram Two-Tier Inference Gateway (`inference_gateway.t
 
 | Subtask Policy | Permitted Context | Allowed Model Routing | Mandatory Sanitization |
 | :--- | :--- | :--- | :--- |
-| **`PERSONAL`** | Full encrypted Memory Vault, Infinite-Hop Personal Neural Network (`Work · People · Life`), 3-Horizon episodic claims, and personal documents. | Paid Gemini 3.8 Flash (primary with thinking) & Paid Gemini 2.5 Pro (fallback) under strict Zero Data Retention (ZDR). | Never routed to free-token pools or public web scrapers. |
+| **`PERSONAL`** | Full encrypted Memory Vault, Infinite-Hop Personal Neural Network (`Work · People · Life`), 3-Horizon episodic claims, and personal documents. | Paid Gemini 4 Hydrogen (primary with thinking) & Paid Gemini 4 Neon (fallback) under strict Zero Data Retention (ZDR). | Never routed to free-token pools or public web scrapers. |
 | **`PUBLIC_ONLY`** | Sanitized search queries, public URLs, and generic domain constraints. | Multi-Provider Free-Token Pool (Groq LPU, NVIDIA NIM, OpenRouter Free, OmniRoute) & `Live Web & Places Scout`. | Must pass through `stripVaultAndPiiFromPublicSubtask` + `compressPublicContextTokens` prior to dispatch. |
 
 ```mermaid
 sequenceDiagram
     participant User as User Prompt
-    participant Laya as Laya <15ms Preflight
+    participant Preflight as Sub-15ms Preflight
     participant Gateway as Two-Tier Inference Gateway
-    participant Paid as Paid Gemini 3.8 Flash (ZDR)
+    participant Paid as Paid Gemini 4 Hydrogen (ZDR)
     participant Public as Live Web & Places Scout / Free Pool
 
-    User->>Laya: "Find a quiet Italian restaurant near Maya's soccer field for Saturday"
-    Laya->>Gateway: Resolve Maya's field neighborhood ("Northside") from Personal Vault
+    User->>Preflight: "Find a quiet Italian restaurant near Maya's soccer field for Saturday"
+    Preflight->>Gateway: Resolve Maya's field neighborhood ("Northside") from Personal Vault
     Gateway->>Gateway: stripVaultAndPiiFromPublicSubtask("Northside quiet Italian restaurant Saturday")
     par PUBLIC_ONLY Subtask
         Gateway->>Public: Search public venues in "Northside" (Zero family names or vault IDs)
@@ -106,7 +106,7 @@ stateDiagram-v2
 ## 5. Implementation Requirements
 
 To comply with RFC 0002, any Exogram-compatible runtime MUST:
-1. Enforce the 8–12 Semantic Tool Selector (`tool_discovery.ts`) so agents only receive tools matching the user's verified turn intent.
+1. Enforce the 8-12 Semantic Tool Selector (`tool_discovery.ts`) so agents only receive tools matching the user's verified turn intent.
 2. Scrub all `PUBLIC_ONLY` subtasks via `stripVaultAndPiiFromPublicSubtask` before invoking external search or free-tier inference endpoints.
 3. Enforce `Household` vs. `Work` sphere isolation across all FastMCP connectors and Instinct operator sessions.
 4. Require a cryptographic $C_{tok}$ token (RFC 0003) for every state-mutating connector call.

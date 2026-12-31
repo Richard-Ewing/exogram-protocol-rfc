@@ -1,7 +1,7 @@
-# Layer 2: 6-Point Agent Contract, 6 Honest Kernels & 8–12 Semantic Tool Selector
+# Layer 2: 6-Point Agent Contract, 6 Honest Kernels & 8-12 Semantic Tool Selector
 
 > ### ⚡ The 2-Second Summary
-> Flooding an LLM with 50+ tools degrades reasoning accuracy and invites prompt injection. **Layer 2** scopes every turn to **8–12 semantically matched tools**, wraps external tool outputs in **`provenance.untrusted_content`** envelopes, and orchestrates **6 Honest First-Party Kernels** whose contributions are verified against the final turn citations.
+> Flooding an LLM with 50+ tools degrades reasoning accuracy and invites prompt injection. **Layer 2** scopes every turn to **8-12 semantically matched tools**, wraps external tool outputs in **`provenance.untrusted_content`** envelopes, and orchestrates **6 Honest First-Party Kernels** whose contributions are verified against the final turn citations.
 
 ---
 
@@ -11,7 +11,7 @@ Layer 2 (`agent_swarm_router.ts` and `tool_discovery.ts`) governs how intelligen
 
 Instead of exposing monolithic tool catalogs or opaque third-party bot personas, Layer 2 enforces three architectural guarantees:
 1. **The 6-Point Agent Contract & 6 Honest Kernels:** Every kernel has a transparent, first-party architectural role and must pass post-synthesis citation verification (`verifyAgentContributionsAgainstTurnOutput`) to be marked `Complete · Cited`.
-2. **The 8–12 Semantic Tool Selector:** Outbound tool declarations are dynamically scoped to 5 core meta-tools plus 5–7 semantically matched tools (`<= 12` per turn).
+2. **The 8-12 Semantic Tool Selector:** Outbound tool declarations are dynamically scoped to 5 core meta-tools plus 5-7 semantically matched tools (`<= 12` per turn).
 3. **Normalized Provenance Envelopes:** All external tool results carry explicit `provenance.untrusted_content` and `residual_unknowns` metadata.
 
 ---
@@ -36,19 +36,19 @@ In conventional multi-agent UIs, every dispatched agent claims credit even if it
 
 ---
 
-## 3. The 8–12 Semantic Tool Selector (`tool_discovery.ts`)
+## 3. The 8-12 Semantic Tool Selector (`tool_discovery.ts`)
 
 Before calling the foundation model, `tool_discovery.ts` selects at most **12 tools** for the outbound `functionDeclarations` payload:
 
 ### 3.1 The 5 Core Always-Available Meta-Tools
-1. `render_live_widget` — Emits any of the 13 schema-validated A2UI Composable Living Tiles.
-2. `search_memory_vault` — Queries the Infinite-Hop Personal Neural Network across `Work`, `People`, and `Life`.
-3. `update_memory_vault` — Proposes a 3-Horizon episodic or durable memory mutation (gated by `evaluateInstinctPreMutationGate`).
-4. `find_tool` — Dynamically expands domain-specific FastMCP connectors on demand if the turn requires a specialized integration.
-5. `extract_public_page_records` — Sandboxed extraction of structured entities, prices, or venues from public web pages.
+1. `render_live_widget` - Emits any of the 13 schema-validated A2UI Composable Living Tiles.
+2. `search_memory_vault` - Queries the Infinite-Hop Personal Neural Network across `Work`, `People`, and `Life`.
+3. `update_memory_vault` - Proposes a 3-Horizon episodic or durable memory mutation (gated by `evaluateInstinctPreMutationGate`).
+4. `find_tool` - Dynamically expands domain-specific FastMCP connectors on demand if the turn requires a specialized integration.
+5. `extract_public_page_records` - Sandboxed extraction of structured entities, prices, or venues from public web pages.
 
-### 3.2 5–7 Semantically Matched Domain Tools
-Based on Laya's `<15ms` intent resolution, 5 to 7 additional FastMCP tools (Gmail, Google Calendar, Google Drive, Editorial SVG Diagram Engine, HyperFrames Video Composer, or Instinct Browser Operator) are attached. Crucially, core tools and Living Tiles are **never** gated behind brittle keyword regexes; the model decides tool invocations natively via System 2 reasoning.
+### 3.2 5-7 Semantically Matched Domain Tools
+Based on the deterministic preflight `<15ms` intent resolution, 5 to 7 additional FastMCP tools (Gmail, Google Calendar, Google Drive, Editorial SVG Diagram Engine, HyperFrames Video Composer, or Instinct Browser Operator) are attached. Crucially, core tools and Living Tiles are **never** gated behind brittle keyword regexes; the model decides tool invocations natively via System 2 reasoning.
 
 ---
 

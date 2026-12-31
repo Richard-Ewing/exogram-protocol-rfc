@@ -7,7 +7,7 @@
 
 ## 1. Abstract
 
-Flat vector databases retrieve isolated text fragments based on cosine similarity, losing multi-step relational chains and returning outdated facts alongside current ones. Meanwhile, naive shallow fixed-hop breadth-first graph queries fail whenever a real-world question requires traversing deeper associative paths across work, family, and personal preferences—or explode into noise when hitting high-degree "hub" nodes (like the user's own name or primary company).
+Flat vector databases retrieve isolated text fragments based on cosine similarity, losing multi-step relational chains and returning outdated facts alongside current ones. Meanwhile, naive shallow fixed-hop breadth-first graph queries fail whenever a real-world question requires traversing deeper associative paths across work, family, and personal preferences - or explode into noise when hitting high-degree "hub" nodes (like the user's own name or primary company).
 
 Layer 3 of the Exogram Protocol (Master Plan v5) solves this with four integrated mechanisms:
 1. **Infinite-Hop Associative Spreading Activation + HippoRAG 2 Spectral PPR**
@@ -26,7 +26,7 @@ $$
 $$
 
 Where:
-- $\mathbf{s}_0$ is the seed activation vector initialized from Laya's `<15ms` entity resolver.
+- $\mathbf{s}_0$ is the seed activation vector initialized from the deterministic preflight `<15ms` entity resolver.
 - $\gamma = 0.72$ is the per-hop associative decay constant.
 - $D^{-1/2} A D^{-1/2}$ is the **HippoRAG 2 symmetrically normalized adjacency matrix**, applying hub-node damping $w(u,v) = \frac{1}{\sqrt{(1 + \text{deg}(u))(1 + \text{deg}(v))}}$.
 
@@ -66,8 +66,8 @@ Exogram classifies every incoming vault claim into one of three temporal horizon
 
 People move homes, kids advance grades, and project budgets change. When a user updates a single-valued scalar attribute:
 1. **Scalar Conflict Supersession:** During retrieval, single-valued scalar slots (`home_location`, `property_acreage`, `grade_level`, `current_role`, `dietary_restriction`) are grouped by `(subject_entity, predicate_slot)`. The latest verified claim automatically supersedes older conflicting claims at read time, preventing the model from hallucinating outdated values.
-2. **Mega-Topic Cap on Personal Turns:** When Laya classifies a turn's primary sphere as `People` or `Life`, `episodic_memory_lifecycle.ts` caps `Work` venture mega-topics so career context never hijacks personal or family conversations.
-3. **Contrastive Claim-Predicate Entailment (`scoreClaimPredicateEntailment`):** A retrieved memory card is only promoted from `Available` to `Used` in the Context Inspector if the assistant's final response shares predicate-level token overlap—never via generic meta-words (`options`, `new`, `series`) or bare proper-noun mentions.
+2. **Mega-Topic Cap on Personal Turns:** When the deterministic preflight classifies a turn's primary sphere as `People` or `Life`, `episodic_memory_lifecycle.ts` caps `Work` venture mega-topics so career context never hijacks personal or family conversations.
+3. **Contrastive Claim-Predicate Entailment (`scoreClaimPredicateEntailment`):** A retrieved memory card is only promoted from `Available` to `Used` in the Context Inspector if the assistant's final response shares predicate-level token overlap - never via generic meta-words (`options`, `new`, `series`) or bare proper-noun mentions.
 
 ---
 
